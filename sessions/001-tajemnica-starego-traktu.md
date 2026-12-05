@@ -180,3 +180,20 @@ To są zeznania goblina, nie niezależnie potwierdzone fakty. Nie ustalono, czy 
 - **WT Terbeka:** nadal tymczasowe 10/15, wymaga weryfikacji wcześniejszych błędnie rozliczonych obrażeń. Nie dopisano nieznanych obrażeń Harlana.
 - **Nierozstrzygnięte:** tożsamość zleceniodawcy, odbiorcy i ewentualny związek obu ludzi; znaczenie znaku Kruka; związek symbolu z medalionem; zawartość pakunku; liczba pozostałych osób pilnujących traktu.
 - **Następna decyzja:** Terbek, Harlan i Edric są przy strażnicy. Wcześniej ruszyli w stronę rozwidlenia, ale zawrócili, by przesłuchać goblina. Terbek może kontynuować rozmowę, zdecydować o losie goblina albo ruszyć ponownie w stronę rozwidlenia. Nie podejmuj decyzji za Terbeka.
+
+
+---
+
+## Korekta mechaniki walki — WT, pancerz i nóż Terbeka (2026-12-05)
+
+Po ponownej weryfikacji karty bohatera, zasad szybkiego dostępu i polskiego podręcznika *Dragonbane — Zasady* (wydruk drugi, marzec 2026) ustalono:
+
+- **Maksymalna WT Terbeka:** 15.
+- **Pancerz Terbeka:** 0 — karta nie wykazuje założonej zbroi.
+- **Obrażenia otrzymane od goblina:** MG podał wynik 5 na kości obrażeń krótkiego miecza. Przyjęto, że atak trafił; pancerz 0 nie redukuje obrażeń.
+- **Aktualna WT Terbeka:** **10/15**. To przyjęty stan kampanii. Zastrzeżenie: w zapisie nie zachował się test ataku goblina, więc nie da się odtworzyć pełnego rozstrzygnięcia mechanicznego.
+- **Nóż Terbeka:** broń zadaje **k8** obrażeń i ma cechę „kłujący”; przy obrażeniach z ataku nożem stosuje się modyfikator **SIŁ +k4**. Test ataku wykonuje się umiejętnością **Noże 14** (powiązaną z ZRC).
+- **Błędny wcześniejszy rzut:** Terbek rzucił k10 i uzyskał 1 na obrażenia noża, ponieważ MG błędnie wskazał k10. Tego wyniku nie przeliczamy ani nie traktujemy jako prawidłowego rzutu k8. Jeżeli będzie potrzebne dokładne rozliczenie obrażeń zadanych goblinowi, rzut trzeba będzie ponowić za zgodą gracza.
+- **Pozostałe niepewności walki:** nie zapisano liczbowych obrażeń Harlana ani poprawnego testu ataku Terbeka drągiem. Nie dopisuje się tych wartości wstecz.
+
+Powyższe rozliczenie nie zmienia faktu fabularnego, że goblin został obezwładniony i jest związany.
