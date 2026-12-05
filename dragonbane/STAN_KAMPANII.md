@@ -105,3 +105,26 @@ Karta określa WT maks. 15 i SW maks. 11. MG wcześniej ogłosił WT 10/15 po at
 4. Woźnica Bren i jego zainteresowanie Terbekiem — nierozstrzygnięte.
 
 **Punkt wznowienia:** Edric pyta, czy pakunek został otwarty i czy pieczęć jest cała. Terbek już potwierdził, że pieczęć jest cała; przypomniał sobie właśnie treść kartki z hasłem „kruk odleciał”. Harlan i Edric czekają na jego reakcję.
+
+---
+
+## Aktualizacja stanu kampanii — przesłuchanie goblina i trop Kruka (2026-12-05)
+
+**Ten wpis zastępuje wcześniejsze punkty wznowienia umieszczające Terbeka przy brodzie przed odzyskaniem Edrica.**
+
+- **Miejsce:** przy starej strażnicy; Terbek, Harlan i Edric wrócili tam, by przesłuchać goblina.
+- **Terbek:** otrzymał od Harlana 7 srebrników (5 za odnalezienie Edrica, 2 za odzyskanie przesyłki). Stan srebra: 17, jeśli nie wydano początkowych 10; koszt piwa nie został odnotowany. WT 10/15 nadal jest tymczasowe i wymaga sprawdzenia.
+- **Edric:** odnaleziony i uwolniony. Człowiek, który przekazał mu pakunek, miał ciemny płaszcz i rękawiczki, był szczupły, mówił spokojnym, stanowczym głosem. Edric nie zna odbiorcy i nie potrafi potwierdzić, czy nadawca był tym samym człowiekiem, który wynajął goblina.
+- **Goblin:** przytomny i związany. W zeznaniach twierdzi, że dwa dni wcześniej przy starym młynie spotkał człowieka w ciemnym płaszczu, rękawiczkach i kapturze, który zapłacił mu kilka srebrników. Miał obserwować trakt, zabrać torbę od posłańca, schować ją w strażnicy i czekać na dalsze instrukcje. Nie miał otwierać pakunku ani zabijać posłańca, jeśli ten nie stawiał oporu. Twierdzi, że zleceniodawca nosił pierścień z krukiem o rozłożonych skrzydłach i znakiem przypominającym zakrzywiony pazur. Według goblina zleceniodawca kazał mu zgłosić, jeśli zobaczy medalion z krukiem. Goblin mówi też, że nie był jedynym pilnującym drogi, ale nie zna liczby pozostałych.
+- **Pakunek:** przy koniach, nieotwarty, pieczęć nienaruszona. Terbek zauważył, że jest wielkości grubego bochenka chleba, dość ciężki, z czymś delikatnie przesuwającym się w środku. Pieczęć przedstawia kruka i dodatkowy znak przypominający półksiężyc/zakrzywiony pazur.
+- **Medalion Terbeka:** kruk na medalionie przypomina kruka z pieczęci, ale nie jest identyczny; związek pozostaje niepotwierdzony.
+
+### Aktywne wątki
+1. Ustalić, kim jest odbiorca przy rozwidleniu i jaki znak miał go rozpoznać.
+2. Ustalić, czy człowiek, który przekazał pakunek Edricowi, jest zleceniodawcą goblina.
+3. Zbadać znaczenie symbolu Kruka i dodatkowego znaku przypominającego zakrzywiony pazur.
+4. Ustalić związek symbolu z rodzinnym medalionem Terbeka; goblin twierdzi, że zleceniodawca kazał mu zgłosić pojawienie się medalionu.
+5. Ustalić, gdzie znajduje się stary młyn i czy przy trakcie działają inni ludzie.
+6. Zdecydować, co zrobić z zapieczętowanym pakunkiem; nie otwierano go.
+
+**Punkt wznowienia:** przy starej strażnicy po przesłuchaniu goblina. Goblin jest przytomny i związany. Harlan i Edric czekają na dalszą decyzję Terbeka. Nie rozstrzygaj za gracza.
