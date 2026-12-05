@@ -196,3 +196,15 @@ Do uzupełnienia.
 | Data / sesja | Zmiana |
 |---|---|
 | 2026-12-05 | Zweryfikowano stan po walce przy brodzie: przyjęto 5 utraconych WT i aktualną wartość **10/15 WT**. Pancerz Terbeka wynosi **0** (brak założonej zbroi). Doprecyzowano zasady ataku nożem: kość obrażeń **k8**, modyfikator **SIŁ +k4**; test ataku wykonuje się umiejętnością Noże 14. |
+
+
+## Uzupełnienie zapisu walki — obrażenia zadane goblinowi (2026-12-05)
+
+W późniejszym uzupełnieniu gracz podał prawidłowe rzuty obrażeń dla udanego ataku nożem:
+- k8 (obrażenia noża): **8**
+- k4 (modyfikator SIŁ): **3**
+- Razem przed pancerzem: **11**
+- Pancerz goblina: **1**
+- Obrażenia końcowe: **10**
+
+Goblin miał 9 WT, zatem atak Terbeka sprowadził jego WT do **0**. Goblin przeżył zgodnie z rozegraną narracją; został później nieprzytomny i związany. Pierwotny błędny rzut k10 = 1 nie jest używany. Aktualna WT Terbeka pozostaje **10/15**.
