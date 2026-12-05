@@ -223,3 +223,35 @@ Gracz doprecyzował kolejność zdarzeń: Terbek wykonał swój atak, zanim gobl
 - Goblin miał 9 WT, więc jego WT spadła do 0; zgodnie z rozegraną narracją przeżył i został później związany.
 
 Wszystkie wcześniejsze wpisy w tym dzienniku mówiące, że Terbek ma 10/15 WT lub otrzymał 5 obrażeń od goblina, są zastąpione niniejszą korektą. Nie traktować ich jako aktualnego stanu postaci.
+
+
+## Dalszy ciąg sesji — spotkanie przy rozwidleniu i przesłuchanie (2026-12-05, zapis bieżący)
+
+Ten wpis jest najnowszym zapisem sesji 001 i zastępuje wcześniejsze punkty wznowienia.
+
+Terbek, Harlan i Edric udali się z pakunkiem na spotkanie przy rozwidleniu. Terbek ukrył się i obserwował okolicę; dostrzegł drugiego obserwatora. Harlan pomógł schwytać tego człowieka, zanim zdołał uciec. Przy mężczyźnie znaleziono krótki sztylet, sakiewkę, sznurek, scyzoryk i złożony skrawek papieru. Terbek zabrał sztylet i sakiewkę. Treść skrawka została podana w scenie: „Jeśli przesyłka nie dotrze przed świtem, zmienić miejsce spotkania. Nie dopuścić, by medalion trafił w niepowołane ręce. Człowiek przy słupku zna dalsze instrukcje.” Pod spodem znajdował się symbol kruka i zakrzywiony znak. Autor kartki nie został ustalony.
+
+Człowiek przy słupku przedstawił się jako Aldren. Wygląd: szczupła twarz, kilkudniowy zarost, blizna wzdłuż lewego policzka. Aldren twierdzi, że działa dla „Strażników Kruka”, a schwytany obserwator i goblin należą do „Czarnego Kruka”. Twierdzi również, że poszukiwany jest przedmiot, który kiedyś znajdował się wewnątrz medalionu Terbeka. Są to wyłącznie zeznania Aldrena — nie zostały niezależnie potwierdzone.
+
+Wszyscy zostali przeniesieni do starej strażnicy. Obecni: Terbek, Harlan, Edric, Aldren, goblin oraz schwytany obserwator. Terbek schował medalion pod koszulą, tak aby nie był widoczny.
+
+Terbek przesłuchał Aldrena, a następnie skonfrontował go z zeznaniami obu więźniów. Goblin zeznał, że otrzymał zapłatę od człowieka w ciemnym płaszczu, noszącego pierścień z symbolem kruka i zakrzywionym znakiem; miał obserwować trakt i przejąć torbę, ale nie znał nazwy żadnej organizacji. Schwytany obserwator powiedział, że widział Aldrena przy rozwidleniu, a być może także w pobliżu starego młyna; nie zna jego nazwiska ani nazwy organizacji. Aldren zaprzeczył, że zna obu więźniów. Zeznania są sprzeczne i nie rozstrzygają, kto mówi prawdę.
+
+Aldren podał, że nie otwierał pakunku i nie zna jego zawartości. Twierdzi, że był w pobliżu starego młyna, ale zaprzecza, by zlecał goblinowi kradzież torby. Nie przedstawiono dowodów potwierdzających te twierdzenia.
+
+### Rozdzielenie ustaleń
+- **FAKT rozegrany:** Terbek ukrył medalion pod koszulą.
+- **FAKT rozegrany:** Aldren, goblin i obserwator znajdują się w starej strażnicy; więźniowie pozostają pod nadzorem Harlana.
+- **ZEZNANIE goblina:** pracował za zapłatę dla człowieka z pierścieniem kruka; nie zna organizacji.
+- **ZEZNANIE obserwatora:** widział Aldrena przy rozwidleniu i być może przy młynie; nie zna organizacji.
+- **ZEZNANIE Aldrena:** służy Strażnikom Kruka; więźniowie mają być związani z Czarnym Krukiem; nie zna zawartości pakunku.
+- **NIEUSTALONE:** czy te organizacje istnieją; dla kogo naprawdę pracują poszczególne osoby; czy Aldren zna goblina/obserwatora; co znajduje się w pakunku; czy zleceniodawca goblina jest tym samym człowiekiem, który przekazał pakunek Edricowi.
+
+### Stan postaci i przedmiotów
+- WT Terbeka: 15/15; pancerz 0.
+- Medalion: ukryty pod koszulą; nie został pokazany więźniom.
+- Pakunek: nadal zamknięty, pieczęć nienaruszona; znajduje się przy Edricu.
+- Terbek otrzymał wcześniej 7 srebrników od Harlana. Stan 17 srebrników pozostaje warunkowy — nie odnotowano ewentualnych wydatków.
+- Terbek zabrał sztylet i sakiewkę schwytanego obserwatora; zawartości sakiewki nie policzono.
+
+**Punkt wznowienia:** stara strażnica. Terbek właśnie skonfrontował Aldrena z zeznaniami goblina i obserwatora. Pakunek pozostaje nieotwarty. Następną decyzję podejmuje gracz.
