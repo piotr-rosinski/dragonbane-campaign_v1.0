@@ -58,6 +58,8 @@ Skopiuj `templates/character.md` do `characters/player-characters/<id-bohatera>/
 
 Osobna dokumentacja dla kampanii Dragonbane. Nie mieszać jej z zasadami D&D 5e:
 - [START HERE — instrukcja i mapa dokumentacji](dragonbane/START_HERE.md)
+- [Główne opracowanie zasad Dragonbane](dragonbane/OMOWIENIE_PODRECZNIKA_ZASADY.md)
+- [Oryginalny podręcznik zasad — PDF](dragonbane/DB_Box_Zasady_2026-03_WEB.pdf)
 - [Skrót zasad dla MG](dragonbane/ZASADY_SZYBKI_DOSTEP.md)
 - [Drużyna — skrót przy stole](dragonbane/DRUZYNA.md)
 - [Indeks NPC](dragonbane/NPC_INDEX.md)
