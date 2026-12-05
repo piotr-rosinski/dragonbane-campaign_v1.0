@@ -1,0 +1,189 @@
+# Przygoda 001 — Tajemnica Starego Traktu
+
+> Status: przygotowana, nierozgrywana.  
+> Typ: przygoda szkoleniowa / one-shot wprowadzający.  
+> Czas: około 35–40 minut.  
+> Bohaterowie: Terbek (niziołek, złodziej) i Eliah (elf, mag animista).  
+> Cel szkoleniowy: nauczyć podstaw testów, eksploracji, współpracy i walki bez wykładu poza fikcją.
+
+## Założenia prowadzenia
+
+- To nowa, osobna przygoda wprowadzająca. Nie zakładaj, że bohaterowie znają się wcześniej.
+- Terbek zaczyna sam. Dopiero po kilku minutach przenosimy scenę do Eliaha; następnie spotykają się i otrzymują wspólny cel.
+- Gracze wykonują wszystkie rzuty sami. MG mówi, jakiej umiejętności/cechy użyć, czy test ma błysk/zgrzyt, oraz jakie kości rzucić.
+- Nie każ rzucać za każdą czynność. Testuj tylko wtedy, gdy wynik jest niepewny i ma znaczenie.
+- Nie odbieraj graczom decyzji. Sceny poniżej są ramą, nie kolejnością wymuszonych działań.
+- Używaj zasad z `../ZASADY_SESJI_WPROWADZAJACEJ.md`; w razie wątpliwości sprawdź wskazaną stronę podręcznika.
+- Przed rozpoczęciem sprawdź aktualne karty Terbeka i Eliaha w `../../characters/player-characters/`. Nie zgaduj ich WT, SW, broni, pancerza ani poziomów umiejętności.
+
+## Tajemnica dla MG
+
+Od kilku dni znikają drobne przesyłki na starym trakcie. Zaginął także posłaniec, który przewoził zapieczętowany list. W opuszczonej strażnicy przy brodzie ukrywa się goblin-zwiadowca, który zabrał torbę posłańca. Goblin nie jest potworem według podręcznika, lecz zwykłą PN. Nie musi walczyć do śmierci: może uciec, poddać się lub targować.
+
+List ma być haczykiem na przyszłość. Jego treść pozostaje nieujawniona w tej przygodzie. Nie ustalaj z góry, że list dotyczy któregoś z osobistych wątków bohaterów.
+
+## Harmonogram
+
+| Czas | Scena | Cel mechaniczny |
+|---|---|---|
+| 0–7 min | Terbek w osadzie | Odgrywanie, obserwacja, test umiejętności |
+| 7–12 min | Eliah na skraju lasu | Eksploracja, ślady, kontakt z PN |
+| 12–17 min | Spotkanie przy brodzie | Rozmowa i wspólny cel |
+| 17–25 min | Podejście do strażnicy | Skradanie, Czujność, decyzje |
+| 25–35 min | Strażnica i goblin | Inicjatywa, akcja, atak, obrona, obrażenia |
+| 35–40 min | Powrót z torbą | Zakończenie i omówienie zasad |
+
+Czas jest orientacyjny. Jeśli gracze długo rozmawiają lub wybierają inne rozwiązanie, skróć drogę albo zakończenie; nie przyspieszaj na siłę nauki walki.
+
+---
+
+## Scena 1 — Terbek rozpoczyna samotnie (0–7 min)
+
+### Tekst dla gracza
+
+> Poranek jest chłodny. W niewielkiej osadzie przy starym trakcie życie toczy się swoim rytmem. Kupcy rozstawiają stragany, ktoś naprawia wóz, a przy gospodzie słychać kłótnię dwóch podróżnych.
+>
+> Siedzisz przy drewnianym stole, kiedy zauważasz coś dziwnego: pod ławą leży niewielka skórzana sakiewka. Nie wygląda na porzuconą przypadkiem.
+>
+> W tej samej chwili do gospody wpada zdenerwowany mężczyzna:
+>
+> — Zaginął posłaniec! Ktoś widział go ostatnio przy starym brodzie!
+
+### Możliwe działania
+
+- Obejrzeć sakiewkę lub miejsce, w którym leżała.
+- Porozmawiać z gospodarzem albo podróżnymi.
+- Wypytać o posłańca i stary trakt.
+- Zignorować sprawę i zrobić coś zupełnie innego.
+
+### Wskazówki dla MG
+
+Nie zakładaj, że sakiewka musi być ważnym przedmiotem. Może zawierać kilka miedziaków i ślad błota z leśnej drogi. Jeśli gracz dokładnie opisze działanie, nagródź go informacją; test SZUKANIA stosuj tylko wtedy, gdy coś rzeczywiście ukryto i wynik jest niepewny. Przypomnij, że zwykła rozmowa nie wymaga testu. PRZEKONYWANIE ma sens, gdy próbuje zmienić czyjąś decyzję.
+
+Informacja, którą można zdobyć w osadzie: posłaniec szedł w stronę starego brodu, a ktoś widział ruch przy opuszczonej strażnicy.
+
+## Scena 2 — Eliah na skraju lasu (7–12 min)
+
+### Tekst dla gracza
+
+> Las jest spokojny, ale coś zakłóca jego naturalny rytm. Ptaki nagle milkną. Zwierzęta omijają fragment starego traktu, a przy jednej z leśnych ścieżek zauważasz ślady gwałtownej szamotaniny.
+>
+> Na ziemi leży kawałek materiału z nieznanym ci herbem.
+>
+> Niedaleko słyszysz cichy głos:
+>
+> — Pomocy... Czy ktoś tam jest?
+
+To posłaniec, który uciekł napastnikowi, ale jest osłabiony i nie może sam wrócić do osady.
+
+### Możliwe działania
+
+- Obejrzeć ślady i otoczenie (np. CZUJNOŚĆ, SZUKANIE lub PRZETRWANIE — zależnie od konkretnego działania).
+- Udzielić posłańcowi pomocy (LECZENIE, jeśli jest ranny; nie zakładaj obrażeń, jeśli nie są potrzebne).
+- Zapytać o wydarzenia.
+- Rozważyć użycie znanego czaru, jeśli gracz sam na to wpadnie.
+
+### Magia Eliaha
+
+Eliah zna czary: Mowa zwierząt, Opatrzenie i Błyskawica. Zna także swoje sztuczki; szczegóły potwierdź na karcie i w opisie czaru. Nie podpowiadaj automatycznie rozwiązania magicznego i nie pomijaj kosztu SW ani testu Animizmu. Mowa zwierząt wymaga kwadransa, więc nie jest natychmiastową metodą uzyskania informacji w tej krótkiej scenie.
+
+Posłaniec może powiedzieć, że napastnik był mały, zielonoskóry i zabrał skórzaną torbę z listem. Wskazuje strażnicę przy brodzie.
+
+## Scena 3 — Spotkanie przy brodzie (12–17 min)
+
+Terbek dowiaduje się w osadzie, że posłaniec może być w lesie. Eliah otrzymuje od posłańca kierunek do strażnicy. Bohaterowie spotykają się przy brodzie lub na ścieżce prowadzącej do niego.
+
+### Tekst dla graczy
+
+> Ścieżka zwęża się przy starym brodzie. Z jednej strony nadchodzi niziołek, z drugiej elf. Oboje zauważacie, że drugi podróżny nie wygląda na przypadkowego wędrowca.
+>
+> Zza pobliskiego głazu dobiega słaby głos posłańca:
+>
+> — Zabrali mi torbę. Jest w niej list, który musi dotrzeć do burmistrza. Widziałem napastnika. Ukrył się w starej strażnicy. Sam nie dam rady jej odzyskać.
+
+Pozwól graczom przedstawić swoje postacie i zdecydować, czy współpracują. Nie wymuszaj natychmiastowego zaufania.
+
+### Wspólny cel
+
+Odzyskać torbę posłańca i dostarczyć ją do osady. Posłaniec nie zna dokładnej liczby napastników; nie potwierdzaj, że jest ich więcej niż jeden.
+
+## Scena 4 — Podejście do strażnicy (17–25 min)
+
+### Opis
+
+> Stary trakt prowadzi przez gęstniejący las. Wśród drzew widać kamienną strażnicę, częściowo porośniętą bluszczem. Przy wejściu leżą świeże ślady małych stóp. Z wnętrza dobiega cichy szelest.
+
+### Wybory
+
+1. **Podejść ostrożnie:** jeśli goblin może ich dostrzec i aktywnie wypatruje intruzów, rozstrzygnij SKRADANIE Terbeka przeciw CZUJNOŚCI goblina. Jeśli Eliah także się skrada, jego test rozpatruj osobno. Przy grupowym skradaniu jedna porażka może zdradzić całą grupę.
+2. **Obejrzeć tropy:** dobierz umiejętność do opisanego działania. Nie podawaj informacji, której postać nie mogła uzyskać.
+3. **Wejść otwarcie:** goblin zauważy bohaterów i dojdzie do rozmowy, próby ucieczki albo walki.
+
+Nie stosuj testu „na wszelki wypadek”. Jeśli goblin nie obserwuje wejścia lub bohaterowie nie próbują się ukryć, nie ma powodu do testu skradania.
+
+## Scena 5 — Strażnica i goblin (25–35 min)
+
+### Opis
+
+> Wnętrze strażnicy pachnie wilgocią i starym drewnem. Przy przewróconej skrzyni siedzi niewielka, zielonkawa istota o długich rękach i dużej głowie. Obok leży skórzana torba.
+>
+> Goblin podrywa się na równe nogi i chwyta za broń.
+>
+> — Stać! To moje! Wynocha!
+
+### Rozwiązania inne niż walka
+
+Bohaterowie mogą spróbować rozmowy, blefu, zastraszenia, skradania się lub podstępu. Goblin może uciec, poddać się albo oddać torbę za obietnicę bezpiecznego odejścia. Nie zmuszaj do walki.
+
+### Walka szkoleniowa
+
+Jeśli dochodzi do walki, przerwij narrację na chwilę i wyjaśnij tylko tę regułę, która jest właśnie potrzebna. Użyj krótkiej ściągi `../ZASADY_SESJI_WPROWADZAJACEJ.md`.
+
+Przećwicz kolejno:
+1. Ustalenie inicjatywy.
+2. Turę: ruch i jedna akcja.
+3. Atak wręcz: test właściwej umiejętności broni.
+4. Reakcję celu: parowanie albo unik, zadeklarowane przed rzutem na obrażenia.
+5. Obrażenia: kość broni, modyfikator zgodnie z cechą/umiejętnością i redukcja przez pancerz.
+6. Nową rundę i ponowne ustalenie inicjatywy.
+
+**Goblin w tej przygodzie:** użyj wariantu ZWIADOWCA z podręcznika (s. 86), jeśli ma być pojedynczym, ostrożnym przeciwnikiem. To PN, nie potwór. Ma Szybkość 10, WT 9, typową skórzaną zbroję (Pancerz 1), Czujność 10, Uniki 10, Skradanie 12, krótki łuk (umiejętność 12, obrażenia k10) i krótki miecz (umiejętność 10, obrażenia k10). W walce używaj tylko broni, którą goblin faktycznie ma w danej scenie. Nie zakładaj, że nosi oba rodzaje broni jednocześnie, jeśli opis sceny tego nie uzasadnia.
+
+Gobliny nie są potworami w rozumieniu zasad. Nie używaj wobec niego automatycznych ataków potworów ani Zajadłości. Zwykła PN ma jedną turę na rundę. Jeśli WT goblina spadnie do zera, MG decyduje, czy zginął, czy przeżył.
+
+**Bezpieczeństwo pierwszej walki:** celem jest nauka reguł, nie pokonanie bohaterów. Nie osłabiaj po cichu rzutów ani nie zmieniaj statystyk po fakcie. Goblin może się wycofać, poddać lub negocjować zgodnie z sytuacją. Niech gracze wiedzą, że mogą wybrać rozwiązanie bez walki.
+
+## Scena 6 — Zakończenie (35–40 min)
+
+Po odzyskaniu torby bohaterowie mogą wrócić do osady. Posłaniec dziękuje im i odbiera przesyłkę.
+
+### Tekst końcowy
+
+> — Nie wiem, jak wam się odwdzięczyć. Gdyby nie wy, ten list nigdy nie dotarłby do adresata.
+>
+> Posłaniec sprawdza pieczęć na torbie. Na chwilę poważnieje.
+>
+> — Mam jednak przeczucie, że to dopiero początek kłopotów...
+
+Nie ujawniaj treści listu. To potencjalny haczyk na następną przygodę, ale jego znaczenie ustalimy dopiero później.
+
+## Po przygodzie — krótkie omówienie
+
+Zapytaj graczy:
+- Czy rozumieją zwykły test, błysk i zgrzyt?
+- Czy rozumieją, kiedy w walce można użyć akcji, parowania i uniku?
+- Który element mechaniki warto jeszcze raz przećwiczyć?
+- Czy chcą kontynuować wątek listu?
+
+## Notatki po rozegraniu
+
+Uzupełnij po sesji:
+- faktycznie rozegrane sceny i czas;
+- decyzje i działania Terbeka oraz Eliaha;
+- los posłańca i goblina;
+- stan torby i listu;
+- obrażenia, zużycie SW i zmiany ekwipunku;
+- nowe fakty, plotki, hipotezy i tajemnice;
+- ewentualny haczyk na kolejną przygodę.
+
+**Status fabularny przed rozegraniem:** wszystkie wydarzenia opisane powyżej są planem MG, a nie faktami, które już zaszły w kampanii.
