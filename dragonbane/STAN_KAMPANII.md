@@ -128,3 +128,14 @@ Karta określa WT maks. 15 i SW maks. 11. MG wcześniej ogłosił WT 10/15 po at
 6. Zdecydować, co zrobić z zapieczętowanym pakunkiem; nie otwierano go.
 
 **Punkt wznowienia:** przy starej strażnicy po przesłuchaniu goblina. Goblin jest przytomny i związany. Harlan i Edric czekają na dalszą decyzję Terbeka. Nie rozstrzygaj za gracza.
+
+
+## Korekta stanu bohatera po walce przy brodzie (2026-12-05)
+
+Po doprecyzowaniu kolejności walki ustalono, że Terbek zaatakował goblina, zanim goblin zdążył zadać mu cios. Goblin został obezwładniony i nie zadał Terbekowi obrażeń. Wcześniejszy zapis o utracie 5 WT był błędny.
+
+- **Aktualna WT Terbeka: 15/15**.
+- **Pancerz Terbeka: 0**.
+- Atak nożem Terbeka: k8 = 8, modyfikator SIŁ k4 = 3; po redukcji pancerzem goblina 1 zadał 10 obrażeń. Goblin miał 9 WT i spadł do 0 WT; przeżył zgodnie z narracją i został związany.
+
+Niniejsza korekta zastępuje wcześniejsze wzmianki o WT Terbeka 10/15 i rzekomych 5 obrażeniach otrzymanych od goblina.
