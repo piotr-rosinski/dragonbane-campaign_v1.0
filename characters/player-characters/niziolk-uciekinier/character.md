@@ -6,7 +6,7 @@
 - **Gatunek:** Niziołek
 - **Profesja:** Złodziej
 - **Wiek:** Młody
-- **Status:** Karta robocza – etap tworzenia postaci (Dragonbane)
+- **Status:** Postać ukończona – gotowa do gry (Dragonbane)
 
 ## Atrybuty
 
@@ -133,6 +133,10 @@ Terbek jest nieufny i ostrożny. Trzyma innych na dystans, obserwuje otoczenie i
 
 Jego najważniejszym celem jest odkrycie prawdy: kim byli jego rodzice, dlaczego go porzucili, co naprawdę oznacza rodzinny przedmiot i dlaczego ktoś ukrywał przed nim jego przeszłość.
 
+### Początek kampanii – teraźniejszość
+
+Około roku po aresztowaniu opiekuna Terbek żyje już na własną rękę. Stopniowo ułożył sobie życie w półświatku, zdobył własne kontakty i potrafi samodzielnie zdobywać środki na utrzymanie. Nie jest już zależny od dawnego opiekuna, choć nie wie, co się z nim stało. W tym momencie kończy się opowieść o dotychczasowej przeszłości Terbeka i rozpoczyna się jego dalsza historia, która będzie rozwijać się w trakcie kampanii.
+
 ### Tajemnice pozostawione do odkrycia
 
 - Kim byli prawdziwi rodzice Terbeka i dlaczego go porzucili?
@@ -177,3 +181,4 @@ Do uzupełnienia.
 | 2026-12-05 | Doprecyzowano, że talizman i rodzinny przedmiot to jeden i ten sam obiekt: stary, otwierany medalion z symbolem kruka. Terbek przypadkiem natrafił na niego podczas innej kradzieży w skarbcu tajemniczej organizacji, rozpoznał symbol i zabrał medalion. Wnętrze jest puste, ale nosi ślady po czymś, co kiedyś się w nim znajdowało. Terbek nie wie, czy organizacja odkryła kradzież; odtąd ma wrażenie, że ktoś go obserwuje. |
 | 2026-12-05 | Ustalono, że Terbek był bardzo mały, gdy został porzucony. Z wczesnego dzieciństwa zachował tylko jedno wspomnienie: kruka. Nie wiadomo jeszcze, czy był to ptak, symbol, czy element jakiegoś zdarzenia. |
 | 2026-12-05 | Doprecyzowano relację Terbeka z opiekunem: traktował go jak pracodawcę, był posłuszny, ale nigdy mu nie ufał. Planował ucieczkę, lecz nie miał pieniędzy ani bezpiecznego miejsca, do którego mógłby odejść. Po aresztowaniu opiekuna odczuwał jednocześnie ulgę, strach przed samodzielnością i ekscytację perspektywą nowego życia. |
+| 2026-12-05 | Zamknięto etap tworzenia przeszłości Terbeka i ustalono początek kampanii: około rok po aresztowaniu opiekuna. Terbek żyje już samodzielnie, ma własne kontakty w półświatku i potrafi się utrzymać. Zmieniono status karty na „Postać ukończona – gotowa do gry”. |
