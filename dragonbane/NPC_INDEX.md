@@ -24,3 +24,8 @@
 Na razie nie ma potwierdzonych, osobnych profili ważnych NPC. Nie twórz ich z domysłów. Użyj [szablonu NPC](templates/NPC_TEMPLATE.md), gdy pojawi się postać wymagająca powracającej roli lub szczegółowej mechaniki.
 
 Starszy rejestr: [characters/npcs.md](../characters/npcs.md).
+
+
+## Aktualizacja po zakończeniu sesji 001
+- **Aldren** — człowiek; wrócił z drużyną do gospody pod nadzorem Harlana. Twierdzi, że miał odebrać pakunek i przekazać go dalej; jego zeznania pozostają niezweryfikowane.
+- **Goblin i obserwator** — pozostawieni związani w starej strażnicy; dalszy los nieustalony.
