@@ -255,3 +255,33 @@ Aldren podał, że nie otwierał pakunku i nie zna jego zawartości. Twierdzi, �
 - Terbek zabrał sztylet i sakiewkę schwytanego obserwatora; zawartości sakiewki nie policzono.
 
 **Punkt wznowienia:** stara strażnica. Terbek właśnie skonfrontował Aldrena z zeznaniami goblina i obserwatora. Pakunek pozostaje nieotwarty. Następną decyzję podejmuje gracz.
+
+
+---
+
+## Zakończenie sesji 001 — powrót do gospody (2026-12-05)
+
+Na prośbę gracza drużyna przerwała dalsze śledztwo i postanowiła wrócić bezpiecznie do osady. Terbek, Harlan i Edric ruszyli razem, nie wybierając leśnych skrótów. Aldren szedł pod nadzorem Harlana. Schwytany obserwator i goblin pozostali związani w starej strażnicy — przed odejściem zabezpieczono ich tak, by nie mogli natychmiast ruszyć za drużyną; nie ustalono, kto później ich przejmie. Nie doszło do kolejnej walki ani pościgu.
+
+Drużyna dotarła do gospody przy starym trakcie. Sesję zakończono tam, bez dalszego przesłuchiwania Aldrena. Terbek zachował medalion ukryty pod koszulą. Otwarty pakunek i jego zawartość zostały zabrane ze sobą i zabezpieczone; nie ustalono jeszcze, komu zostaną przekazane ani jak działają przedmioty.
+
+### Ujawniona zawartość pakunku
+- Długi, płaski metalowy przedmiot przypominający klucz, z wyrytym symbolem kruka o rozłożonych skrzydłach.
+- Mały srebrny element ozdobny, zawinięty w materiał; ma wgłębienie, jakby kiedyś pasował do większego przedmiotu.
+- Terbek zauważył podobieństwo symbolu na metalowym przedmiocie do znaku z medalionu.
+- Aldren zareagował niepokojem i powiedział: „Nie powinieneś był tego otwierać”.
+- Aldren nie nosił widocznego pierścienia. Stwierdził, że widział taki znak, ale sam go nie nosi.
+
+### Ostatnia rozmowa
+Aldren powiedział, że odbiorcą pakunku miał być on sam, ale nie jest jego właścicielem — miał odebrać go i przekazać dalej. Twierdził, że instrukcje otrzymywał od człowieka, którego twarzy nie widział dobrze, przez wiadomości pozostawiane w umówionych miejscach. To zeznanie nie zostało potwierdzone.
+
+### Stan na koniec sesji
+- **Miejsce:** gospoda w osadzie przy starym trakcie.
+- **Terbek:** WT 15/15, pancerz 0; medalion ukryty pod koszulą; ma przy sobie zabrany sztylet i sakiewkę obserwatora (zawartość niepoliczona). Stan srebra pozostaje szacunkowo 17, z zastrzeżeniem nieodnotowanych wydatków.
+- **Harlan i Edric:** bez nowych zgłoszonych obrażeń; wrócili z Terbekiem.
+- **Aldren:** pod nadzorem Harlana; jego dalszy status wymaga decyzji na początku kolejnej sesji.
+- **Goblin i obserwator:** związani i pozostawieni w starej strażnicy; dalszy los nieustalony.
+- **Pakunek:** otwarty; metalowy przedmiot i srebrny element zabezpieczone przy drużynie.
+- **Nierozstrzygnięte:** prawdziwość zeznań Aldrena, tożsamość człowieka przekazującego instrukcje, znaczenie przedmiotów, związek z medalionem i to, czy inni ludzie ruszą tropem drużyny.
+
+**Punkt wznowienia:** następna sesja rozpoczyna się w gospodzie. Drużyna jest chwilowo bezpieczna i może odpocząć. Nie zakładaj, że zagrożenie zostało ostatecznie usunięte.
