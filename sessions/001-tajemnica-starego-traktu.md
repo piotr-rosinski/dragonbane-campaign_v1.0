@@ -106,7 +106,7 @@ Terbek wyjaśnił Harlanowi sytuację i zaproponował wspólny atak. Uzgodnili, 
 - Terbek odskoczył w stronę Harlana, próbując ustawić goblina tak, by Harlan miał czyste pole do ataku.
 - W narracji MG Harlan zaatakował goblina od tyłu i trafił go. Nie zapisano rzutu Harlana ani liczbowych obrażeń, więc nie dopisujemy ich zmyślonych wartości.
 - Terbek zaatakował goblina nożem. Test Noży 14: rzut k20 **4** — sukces.
-- MG poprosił o rzut k10 na obrażenia, a gracz uzyskał **1**. Ten wynik został odnotowany jako rzut wykonany na polecenie MG; rodzaj kości i sposób obliczenia obrażeń wymagają jeszcze poprawnego rozliczenia z zasadami/kartą broni. Nie należy po cichu zmieniać wyniku ani dopisywać nieustalonego modyfikatora.
+- MG pierwotnie błędnie poprosił o rzut k10 na obrażenia; gracz uzyskał wtedy 1. Ten błędny rzut nie jest używany do rozliczenia ataku. Po późniejszej korekcie gracz wykonał prawidłowe rzuty: k8 = **8** oraz modyfikator SIŁ k4 = **3**. Łącznie 11 obrażeń przed pancerzem goblina.
 - Goblin jest ranny i nadal stoi. Stoi teraz między Terbekiem a Harlanem; jest zaskoczony i osłabiony.
 
 **Punkt wznowienia:** walka trwa. Terbek wykonał już atak w bieżącej rundzie. Goblin jest ranny, ma krótki miecz i stoi naprzeciw obu bohaterów. Harlan jest przy goblinie po swoim ataku. Następny ruch należy do goblina zgodnie z kolejnością rundy, chyba że rozstrzygnięcie zasad inicjatywy wykaże inaczej. Nie zakładaj, że goblin padł ani że walka się skończyła.
@@ -192,8 +192,22 @@ Po ponownej weryfikacji karty bohatera, zasad szybkiego dostępu i polskiego pod
 - **Pancerz Terbeka:** 0 — karta nie wykazuje założonej zbroi.
 - **Obrażenia otrzymane od goblina:** MG podał wynik 5 na kości obrażeń krótkiego miecza. Przyjęto, że atak trafił; pancerz 0 nie redukuje obrażeń.
 - **Aktualna WT Terbeka:** **10/15**. To przyjęty stan kampanii. Zastrzeżenie: w zapisie nie zachował się test ataku goblina, więc nie da się odtworzyć pełnego rozstrzygnięcia mechanicznego.
-- **Nóż Terbeka:** broń zadaje **k8** obrażeń i ma cechę „kłujący”; przy obrażeniach z ataku nożem stosuje się modyfikator **SIŁ +k4**. Test ataku wykonuje się umiejętnością **Noże 14** (powiązaną z ZRC).
-- **Błędny wcześniejszy rzut:** Terbek rzucił k10 i uzyskał 1 na obrażenia noża, ponieważ MG błędnie wskazał k10. Tego wyniku nie przeliczamy ani nie traktujemy jako prawidłowego rzutu k8. Jeżeli będzie potrzebne dokładne rozliczenie obrażeń zadanych goblinowi, rzut trzeba będzie ponowić za zgodą gracza.
+- **Nóż Terbeka:** broń zadaje **k8** obrażeń; przy obrażeniach z ataku nożem stosuje się modyfikator **SIŁ +k4**. Test ataku wykonuje się umiejętnością **Noże 14** (powiązaną z ZRC).
+- **Korekta rzutu obrażeń noża:** pierwotny rzut k10 = 1 był błędny i został zastąpiony prawidłowymi rzutami: k8 = **8** oraz k4 = **3** (modyfikator SIŁ). Razem 11 obrażeń przed pancerzem goblina.
 - **Pozostałe niepewności walki:** nie zapisano liczbowych obrażeń Harlana ani poprawnego testu ataku Terbeka drągiem. Nie dopisuje się tych wartości wstecz.
 
 Powyższe rozliczenie nie zmienia faktu fabularnego, że goblin został obezwładniony i jest związany.
+
+
+### Uzupełnienie rozliczenia ataku Terbeka nożem — wynik rzutów (2026-12-05)
+
+Gracz podał prawidłowe wyniki obrażeń dla trafienia nożem:
+- Kość broni: **k8 = 8**.
+- Modyfikator obrażeń SIŁ: **k4 = 3**.
+- Suma przed pancerzem: **8 + 3 = 11**.
+- Pancerz goblina: **1**.
+- Obrażenia po redukcji pancerzem: **11 - 1 = 10**.
+
+Goblin-zwiadowca miał **9 WT**, więc atak Terbeka sam w sobie obniża jego WT do **0** (10 obrażeń wobec 9 WT). Zgodnie z przebiegiem fabularnym goblin przeżył, został później obezwładniony, nieprzytomny i związany przez Terbeka i Harlana. Nie zmieniamy tego ustalonego faktu fabularnego na śmierć goblina. Pierwotny, błędnie zarządzony rzut k10 = 1 jest unieważniony i nie bierze udziału w obliczeniu.
+
+**Uwaga:** WT Terbeka pozostaje **10/15**; ten rzut dotyczył obrażeń zadanych goblinowi, nie obrażeń otrzymanych przez Terbeka.
