@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | Lis | Zwierzę | Spotkany na początku przygody; Bore próbował go uleczyć | Dalszy los i statystyki nieustalone | BRAK — utworzyć, jeśli wróci |
 | Goblin | Humanoidalny / potwór | Spotkany na początku przygody; unieruchomiony przez pnącza | Dalszy los nieustalony | BRAK — sprawdzić bestiariusz, jeśli wróci |
+| Aldren | Człowiek | Schwytany; przebywa w starej strażnicy | Twierdzi, że należy do Strażników Kruka; zeznania niezweryfikowane | BRAK — utworzyć, jeśli wróci |
 
 ## Zasady prowadzenia NPC
 
