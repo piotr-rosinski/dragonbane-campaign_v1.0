@@ -111,9 +111,11 @@ W zamieszaniu po aresztowaniu Terbek wykorzystał okazję i ukradł zapieczętow
 
 ### Kradzież, która zmieniła kierunek jego życia
 
-Terbek później ukradł rodzinny przedmiot. Nie zrobił tego dla pieniędzy ani zwykłej korzyści. Wiedział o nim dzięki dokumentowi i liczył, że sam przedmiot pomoże mu odkryć prawdę o rodzinie oraz własnym pochodzeniu. Nadal nie rozumie w pełni znaczenia ani dokumentu, ani przedmiotu.
+Podczas innej kradzieży Terbek przypadkiem natrafił na skarbiec tajemniczej organizacji. Wśród przechowywanych tam przedmiotów zauważył stary, otwierany medalion ze znakiem przypominającym symbol z pieczęci skradzionego wcześniej dokumentu. Rozpoznał ten trop i postanowił zabrać medalion. Nie zrobił tego dla pieniędzy ani zwykłej korzyści, lecz dlatego, że podejrzewał związek przedmiotu ze swoją rodziną.
 
-Po tej kradzieży zwrócił na siebie uwagę niebezpiecznych ludzi. Od tamtej pory ścigają go nieznani prześladowcy. Czasami dostrzega tajemniczą sylwetkę w tłumie, lecz nie wie, kto za nim podąża ani czego od niego chce.
+Na medalionie widnieje kruk – rodzinny symbol Terbeka. Medalion można otworzyć, ale jego wnętrze jest puste. Widać jednak ślady, że kiedyś znajdowało się w nim coś jeszcze. Terbek nie wie, co to było ani kto to wyjął.
+
+Nie wie również, czy organizacja odkryła kradzież. Od tamtej pory ma jednak wrażenie, że ktoś go obserwuje; czasami dostrzega tajemniczą sylwetkę w tłumie. Nie zna tożsamości obserwatora ani jego zamiarów.
 
 ### Ludzie, których spotkał
 
@@ -130,9 +132,10 @@ Jego najważniejszym celem jest odkrycie prawdy: kim byli jego rodzice, dlaczego
 ### Tajemnice pozostawione do odkrycia
 
 - Kim byli prawdziwi rodzice Terbeka i dlaczego go porzucili?
-- Co dokładnie oznacza symbol na pieczęci dokumentu i jego związek z rodzinnym przedmiotem?
-- Kto był właścicielem rodzinnego przedmiotu i dlaczego był tak ważny?
-- Kto ściga Terbeka po kradzieży i czego chce?
+- Co oznacza kruk – rodzinny symbol widniejący na medalionie i podobny znak na pieczęci dokumentu?
+- Co wcześniej znajdowało się wewnątrz medalionu i kto to wyjął?
+- Dlaczego tajemnicza organizacja przechowywała rodzinny medalion i czy odkryła jego kradzież?
+- Kto obserwuje Terbeka i czego chce?
 - Co stało się z opiekunem po aresztowaniu?
 - Czy dawny przyjaciel z ulicy nadal żyje i gdzie teraz przebywa?
 - Kim był tajemniczy wędrowiec i dlaczego pomógł Terbekowi?
@@ -142,11 +145,11 @@ Jego najważniejszym celem jest odkrycie prawdy: kim byli jego rodzice, dlaczego
 ## Charakterystyczne przedmioty
 
 - **Stary nóż:** Wysłużona pamiątka z ulicznego życia. Towarzyszy Terbekowi od dawna.
-- **Talizman:** Niewielki przedmiot, który Terbek nosi przy sobie, choć nie pamięta, skąd go ma.
+- **Talizman rodzinny:** Stary, otwierany medalion z symbolem kruka. Terbek ukradł go ze skarbca tajemniczej organizacji, gdy podczas innej kradzieży przypadkiem na niego natrafił i rozpoznał symbol podobny do znaku z pieczęci dokumentu. Wnętrze medalionu jest puste, ale widać ślady, że kiedyś coś w nim przechowywano.
 
 ## Pamiątka
 
-- **Tajemniczy talizman:** Terbek wybiera noszony przy sobie talizman jako swoją pamiątkę. Ma dla niego wielką wartość sentymentalną, choć nie pamięta jego pochodzenia. Zgodnie z zasadami pamiątka nie ma praktycznych zastosowań.
+- **Rodzinny medalion z krukiem:** To ten sam przedmiot, który Terbek ukradł ze skarbca tajemniczej organizacji. Jest jego pamiątką i ma dla niego wielką wartość sentymentalną. Zgodnie z zasadami pamiątka nie ma praktycznych zastosowań.
 
 ## Udział w przygodach
 
@@ -166,3 +169,4 @@ Do uzupełnienia.
 | 2026-12-04 | Wybrano tajemniczy talizman jako pamiątkę Terbeka. |
 | 2026-12-05 | Zmieniono główną motywację Terbeka: chce odkryć prawdę o skradzionym rodzinnym przedmiocie i własnym pochodzeniu. Ustalono, że został porzucony jako małe dziecko, a następnie przygarnięty i wykorzystywany przez człowieka z półświatka, który nauczył go złodziejskiego fachu. Opiekun został aresztowany, ale przeżył i może powrócić w przyszłości. |
 | 2026-12-05 | Dodano wydarzenie po aresztowaniu opiekuna: Terbek ukradł i otworzył zapieczętowany dokument. Informacje z dokumentu naprowadziły go na rodzinny przedmiot, który później ukradł świadomie, aby poznać prawdę o swoim pochodzeniu. Symbol na pieczęci przypominał znak związany z przedmiotem. |
+| 2026-12-05 | Doprecyzowano, że talizman i rodzinny przedmiot to jeden i ten sam obiekt: stary, otwierany medalion z symbolem kruka. Terbek przypadkiem natrafił na niego podczas innej kradzieży w skarbcu tajemniczej organizacji, rozpoznał symbol i zabrał medalion. Wnętrze jest puste, ale nosi ślady po czymś, co kiedyś się w nim znajdowało. Terbek nie wie, czy organizacja odkryła kradzież; odtąd ma wrażenie, że ktoś go obserwuje. |
