@@ -230,3 +230,8 @@ Terbek, Harlan i Edric zawrócili do strażnicy, by przesłuchać goblina. Gobli
 Zeznania goblina nie zostały niezależnie potwierdzone. Nie wiadomo, czy jego zleceniodawca jest tą samą osobą, która przekazała pakunek Edricowi. Odbiorca przy rozwidleniu nadal pozostaje nieznany. Pakunku nie otwarto, pieczęć jest cała.
 
 Aktualny punkt gry: przy starej strażnicy po przesłuchaniu goblina. Terbek, Harlan i Edric są obecni; goblin jest przytomny i związany. Pakunek znajduje się przy koniach. Czekamy na decyzję Terbeka.
+
+
+### Korekta rozliczenia obrażeń w walce (2026-12-05)
+
+Prawidłowy rzut obrażeń Terbeka po udanym ataku nożem: k8 = **8**, modyfikator SIŁ k4 = **3**. Suma 11; goblin ma pancerz 1, więc otrzymuje **10 obrażeń**. Goblin-zwiadowca ma 9 WT, zatem jego WT spada do **0**. Zgodnie z rozegraną sesją goblin przeżył, został obezwładniony, nieprzytomny i związany. Wcześniejszy błędny rzut k10 = 1 został unieważniony. WT Terbeka pozostaje 10/15.
