@@ -14,6 +14,7 @@
 ## Mapa plików Dragonbane
 
 - [Skrót zasad dla MG](ZASADY_SZYBKI_DOSTEP.md)
+- [Omówienie podręcznika „Zasady” — pełniejsze opracowanie](OMOWIENIE_PODRECZNIKA_ZASADY.md)
 - [Ściąga zasad do przygody wprowadzającej](ZASADY_SESJI_WPROWADZAJACEJ.md)
 - [Przygoda 001 — Tajemnica Starego Traktu](adventures/001-tajemnica-starego-traktu/PRZYGODA.md)
 - [Drużyna — skrót mechaniczny](DRUZYNA.md)
@@ -37,11 +38,11 @@
 - GitHub jest trwałym archiwum kampanii. W razie rozbieżności najpierw sprawdź najnowszy plik w repozytorium.
 - Ten katalog dotyczy Dragonbane. Głównego README repozytorium nie zmieniamy, ponieważ opisuje ono również wcześniejszą strukturę D&D 5e.
 - Nie duplikuj pełnych kart bohaterów ani profili NPC w indeksach. Indeksy zawierają wyłącznie informacje potrzebne przy stole i linki do szczegółów.
-- Odróżniaj: **FAKT** (potwierdzony), **PLOTKA** (informacja zasłyszana), **HIPOTEZA** (wniosek MG/graczy), **TAJEMNICA MG** (nieujawniona graczom).
+- Fakty, plotki i hipotezy oznaczamy osobno: **FAKT**, **PLOTKA**, **HIPOTEZA**, **TAJEMNICA MG**.
 - Nie dopisuj bohaterom wiedzy, której nie zdobyli w grze.
 - Nie wymyślaj wartości mechanicznych. Jeśli czegoś brakuje, oznacz `DO USTALENIA` i sprawdź podręcznik.
 - Przy cytowaniu zasad podawaj numer strony polskiego podręcznika.
 
 ## Stan dokumentacji
 
-Stan początkowy: 2026-12-04. Skrót zasad opracowano na podstawie dostarczonego podręcznika Dragonbane „Zasady”. Nie jest zamiennikiem podręcznika, zwłaszcza przy wyjątkach, czarach, potworach i szczegółach ekwipunku.
+Stan początkowy: 2026-12-04. Skrót zasad i omówienie podręcznika opracowano na podstawie dostarczonego podręcznika Dragonbane „Zasady”. Nie są zamiennikiem podręcznika, zwłaszcza przy wyjątkach, czarach, potworach i szczegółach ekwipunku.
