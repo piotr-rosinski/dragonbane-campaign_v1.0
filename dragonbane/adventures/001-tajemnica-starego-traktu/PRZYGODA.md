@@ -218,3 +218,15 @@ Odzyskana torba i zapieczętowany pakunek są przy koniach. Pieczęć jest cała
 Terbek przypomniał sobie kartkę z sakiewki: „…przy brodzie. Nie wolno mu oddać przesyłki. Jeśli zapyta o znak, powiedz, że kruk odleciał.” Dopisek: „…przed następnym świtem.” W notesie posłańca przy Starym Brodzie jest wpis „czekać na znak”, a na końcu notesu symbol przypominający kruka z rozłożonymi skrzydłami. Znaczenie tych wskazówek pozostaje nierozstrzygnięte.
 
 **Aktualny punkt sceny:** Terbek, Harlan i uwolniony Edric są w strażnicy. Goblin pozostaje związany i nieprzytomny na zewnątrz. Pakunek jest przy koniach, pieczęć nienaruszona. Edric czeka na dalszą reakcję Terbeka po rozmowie o przesyłce i znaku.
+
+---
+
+## Faktyczny dalszy ciąg rozegranej przygody — przesłuchanie goblina (2026-12-05)
+
+Po uwolnieniu Edrica i odzyskaniu przesyłki Terbek wyraził obawy, że pakunek może być niebezpieczny. Obejrzał go bez otwierania: jest wielkości grubego bochenka chleba, ciężki, z czymś delikatnie przesuwającym się w środku; ciemny materiał jest dobrej jakości i miejscami zabrudzony, sznurek starannie zawiązany, a ciemnoczerwona pieczęć nienaruszona. Pieczęć przedstawia kruka z rozłożonymi skrzydłami i dodatkowy znak przypominający półksiężyc lub zakrzywiony pazur. Symbol przypomina kruka na rodzinnym medalionie Terbeka, ale nie jest identyczny.
+
+Terbek, Harlan i Edric zawrócili do strażnicy, by przesłuchać goblina. Goblin odzyskał przytomność i pozostaje związany. W zeznaniach twierdzi, że człowiek w ciemnym płaszczu, rękawiczkach i kapturze zapłacił mu kilka srebrników przy starym młynie dwa dni wcześniej. Kazał mu obserwować trakt, zabrać torbę posłańcowi, schować ją w strażnicy i czekać na dalsze instrukcje; nie miał otwierać pakunku ani zabijać posłańca, jeśli ten nie stawiał oporu. Goblin pytał Edrica o hasło „kruk odleciał”, którego Edric nie znał. Według goblina zleceniodawca nosił pierścień z symbolem kruka i dodatkowym znakiem przypominającym zakrzywiony pazur. Zleceniodawca miał polecić goblinowi natychmiast zgłosić, jeśli zobaczy medalion z krukiem. Goblin twierdzi, że nie był jedynym pilnującym drogi, ale nie wie, ilu było pozostałych.
+
+Zeznania goblina nie zostały niezależnie potwierdzone. Nie wiadomo, czy jego zleceniodawca jest tą samą osobą, która przekazała pakunek Edricowi. Odbiorca przy rozwidleniu nadal pozostaje nieznany. Pakunku nie otwarto, pieczęć jest cała.
+
+Aktualny punkt gry: przy starej strażnicy po przesłuchaniu goblina. Terbek, Harlan i Edric są obecni; goblin jest przytomny i związany. Pakunek znajduje się przy koniach. Czekamy na decyzję Terbeka.
