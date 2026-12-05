@@ -211,3 +211,15 @@ Gracz podał prawidłowe wyniki obrażeń dla trafienia nożem:
 Goblin-zwiadowca miał **9 WT**, więc atak Terbeka sam w sobie obniża jego WT do **0** (10 obrażeń wobec 9 WT). Zgodnie z przebiegiem fabularnym goblin przeżył, został później obezwładniony, nieprzytomny i związany przez Terbeka i Harlana. Nie zmieniamy tego ustalonego faktu fabularnego na śmierć goblina. Pierwotny, błędnie zarządzony rzut k10 = 1 jest unieważniony i nie bierze udziału w obliczeniu.
 
 **Uwaga:** WT Terbeka pozostaje **10/15**; ten rzut dotyczył obrażeń zadanych goblinowi, nie obrażeń otrzymanych przez Terbeka.
+
+
+## Ostateczna korekta WT Terbeka — kolejność walki (2026-12-05)
+
+Gracz doprecyzował kolejność zdarzeń: Terbek wykonał swój atak, zanim goblin zdążył zadać mu cios. Goblin został następnie obezwładniony, więc nie doszło do skutecznego ataku goblina na Terbeka. Wcześniejsze przyjęcie, że goblin zadał Terbekowi 5 obrażeń, było błędne.
+
+- **WT Terbeka wraca do pełnej wartości: 15/15** (maks. 15).
+- Pancerz Terbeka pozostaje 0.
+- Atak Terbeka nożem: k8 = 8, k4 = 3, suma 11; pancerz goblina 1; obrażenia końcowe 10.
+- Goblin miał 9 WT, więc jego WT spadła do 0; zgodnie z rozegraną narracją przeżył i został później związany.
+
+Wszystkie wcześniejsze wpisy w tym dzienniku mówiące, że Terbek ma 10/15 WT lub otrzymał 5 obrażeń od goblina, są zastąpione niniejszą korektą. Nie traktować ich jako aktualnego stanu postaci.
