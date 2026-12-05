@@ -7,7 +7,7 @@
 - **Wiek:** Młody
 - **Profesja:** Mag
 - **Szkoła magii:** Animizm
-- **Status:** Karta robocza – etap tworzenia postaci
+- **Status:** Karta częściowo uzupełniona — wszystkie dotychczas zatwierdzone dane zapisane; wartości nieustalone pozostają puste
 
 ## Koncepcja i rola
 
@@ -98,11 +98,30 @@ Zatwierdzone poziomy początkowe:
   - **Błyskawica** – zadaje celowi 2k6 obrażeń; następnie losowy inny cel w odległości 2 m otrzymuje 2k4 obrażeń.
 - Księga czarów: należy do wyposażenia Eliaha.
 
-## Elementy do dalszego ustalenia
+## Status uzupełnienia i dane nieustalone
 
-- Weryfikacja współczynników dodatkowych i pozostałych wartości karty.
-- Wygląd i ewentualna przywara.
-- Ostateczne obciążenie i uzupełnienie karty wyposażenia.
+Poniżej rozdzielono informacje potwierdzone od tych, których nie ustalono. Nie wyliczono ani nie dopisano żadnych nowych wartości liczbowych.
+
+### Potwierdzone
+
+- Ród, płeć, wiek, profesja i szkoła magii.
+- Historia, pochodzenie wiedzy o animizmie i główny cel.
+- Wszystkie sześć cech końcowych.
+- Osiem wybranych specjalności wraz z poziomami oraz zapisane poziomy pozostałych umiejętności.
+- Trzy sztuczki magiczne i trzy czary 1. kręgu.
+- Wyposażenie z zestawu maga oraz ustalone zasoby: 6 racji żywności i 6 sztuk srebra.
+
+### Nieustalone — nie uzupełniać bez decyzji gracza lub weryfikacji karty
+
+- WT (wartość maksymalna i aktualna).
+- SW (wartość maksymalna i aktualna).
+- Szybkość.
+- Współczynniki dodatkowe i pozostałe wartości pochodne.
+- Parametry kostura i jego obrażenia.
+- Wygląd, przywara oraz ostateczne obciążenie.
+- Ewentualne brakujące szczegóły karty wyposażenia.
+
+Nie wpisano żadnych domyślnych ani szacunkowych wartości dla powyższych pozycji.
 
 ## Dziennik decyzji
 
@@ -121,4 +140,5 @@ Zatwierdzone poziomy początkowe:
 | 2026-12-04 | Wybrano trzy sztuczki magiczne animisty: Czyściwo, Kuchcik i Trele. |
 | 2026-12-04 | Wybrano trzy czary 1. kręgu: Mowa zwierząt, Opatrzenie i Błyskawica. |
 | 2026-12-04 | Zatwierdzono poziomy początkowe ośmiu specjalności oraz pozostałych umiejętności. |
+| 2026-12-05 | Uporządkowano status karty: wyraźnie oddzielono dane potwierdzone od nieustalonych. Nie dopisano ani nie wyliczono nowych statystyk. |
 
