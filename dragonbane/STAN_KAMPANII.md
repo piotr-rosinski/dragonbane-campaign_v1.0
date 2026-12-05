@@ -61,3 +61,16 @@ Zobacz [NPC_INDEX.md](NPC_INDEX.md). W tej przygodzie pojawili się Harlan (zlec
 - [ ] Potwierdzić kompletność kart Eliaha, Borecheda i Terbeka.
 - [ ] Uzupełnić skróty mechaniczne brakującymi danymi.
 - [ ] Ustalić stosowanie opcjonalnego forsowania testów przed jego użyciem.
+
+
+---
+
+## Aktualizacja punktu wznowienia — walka przy brodzie (2026-12-05)
+
+**Ten wpis zastępuje wcześniejszy opis, według którego Terbek nadal tylko obserwował strażnicę.** Sesja 001 pozostaje otwarta.
+
+Terbek obszedł strażnicę, znalazł tylne drzwi i nie zdołał ich cicho otworzyć. Goblin usłyszał skrzypnięcie, a następnie zauważył Terbeka w krzakach. Terbek uciekł przez gęste zarośla do Harlana. Wspólnie przygotowali zasadzkę: Harlan ukrył się za pniem, a Terbek pokazał się goblinowi i odciągnął jego uwagę.
+
+Walka już trwa. W uproszczonej inicjatywie k10 Terbek wyrzucił 2. Terbek odskoczył w stronę Harlana. Harlan zaatakował goblina od tyłu i w narracji MG trafił, ale nie zapisano rzutu ani liczbowych obrażeń. Terbek trafił goblina nożem (Noże 14, rzut 4). Na polecenie MG rzucił k10 na obrażenia i uzyskał 1; kość obrażeń i modyfikator wymagają weryfikacji, więc nie dopisujemy jeszcze końcowej wartości obrażeń. Goblin jest ranny, nadal stoi i ma krótki miecz.
+
+**Dokładny punkt wznowienia:** po udanym ataku Terbeka. Goblin jest ranny i stoi między Terbekiem a Harlanem; Harlan znajduje się przy nim po ataku od tyłu. Terbek wykonał już swoją akcję w tej rundzie. Kontynuuj walkę, nie zakładając, że goblin został pokonany. Zachowaj kontrolę nad Terbekiem po stronie gracza.
