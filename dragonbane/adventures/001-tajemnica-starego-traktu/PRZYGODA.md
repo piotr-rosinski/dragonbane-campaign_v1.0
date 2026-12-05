@@ -235,3 +235,10 @@ Aktualny punkt gry: przy starej strażnicy po przesłuchaniu goblina. Terbek, Ha
 ### Korekta rozliczenia obrażeń w walce (2026-12-05)
 
 Prawidłowy rzut obrażeń Terbeka po udanym ataku nożem: k8 = **8**, modyfikator SIŁ k4 = **3**. Suma 11; goblin ma pancerz 1, więc otrzymuje **10 obrażeń**. Goblin-zwiadowca ma 9 WT, zatem jego WT spada do **0**. Zgodnie z rozegraną sesją goblin przeżył, został obezwładniony, nieprzytomny i związany. Wcześniejszy błędny rzut k10 = 1 został unieważniony. WT Terbeka pozostaje 10/15.
+
+
+### Korekta kolejności walki i WT Terbeka (2026-12-05)
+
+Po doprecyzowaniu przez gracza: Terbek zaatakował goblina, zanim goblin zdążył zadać mu cios. Goblin został obezwładniony i nie zadał Terbekowi obrażeń. Wcześniejsza informacja, że Terbek stracił 5 WT, była błędna.
+
+**Aktualny stan Terbeka: 15/15 WT**, pancerz 0. Jego atak nożem zadał goblinowi 10 obrażeń po redukcji pancerzem (k8 = 8, SIŁ k4 = 3, pancerz goblina 1); goblin miał 9 WT i spadł do 0 WT, ale przeżył zgodnie z rozegraną narracją.
