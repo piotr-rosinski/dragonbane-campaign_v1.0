@@ -242,3 +242,52 @@ Prawidłowy rzut obrażeń Terbeka po udanym ataku nożem: k8 = **8**, modyfikat
 Po doprecyzowaniu przez gracza: Terbek zaatakował goblina, zanim goblin zdążył zadać mu cios. Goblin został obezwładniony i nie zadał Terbekowi obrażeń. Wcześniejsza informacja, że Terbek stracił 5 WT, była błędna.
 
 **Aktualny stan Terbeka: 15/15 WT**, pancerz 0. Jego atak nożem zadał goblinowi 10 obrażeń po redukcji pancerzem (k8 = 8, SIŁ k4 = 3, pancerz goblina 1); goblin miał 9 WT i spadł do 0 WT, ale przeżył zgodnie z rozegraną narracją.
+
+
+---
+
+# TAJEMNICE MG — PLAN DALSZEGO PROWADZENIA
+> **Nie udostępniać graczowi.** To roboczy plan MG. Nie jest listą zakończeń do wyboru przez gracza. Żadne z nich nie jest z góry ustalone.
+
+## Cztery możliwe kierunki zakończenia
+
+Poniższe warianty są możliwymi finałami obecnego wątku. Wybory Terbeka, zdobyte dowody, sposób potraktowania NPC i dalsze odkrycia mają naturalnie przesuwać historię w stronę jednego z nich. Możliwy jest też finał zupełnie inny, jeśli działania gracza logicznie do niego doprowadzą.
+
+1. **Rozdzielenie dwóch stron Kruka.** Terbek odkrywa, że nazwy „Strażnicy Kruka” i „Czarny Kruk” odnoszą się do rywalizujących grup, a Aldren może być łącznikiem lub człowiekiem próbującym przejąć przedmiot. Finał może polegać na ujawnieniu spisku, przekazaniu dowodów właściwej stronie albo doprowadzeniu do spotkania przywódców. Nie przesądzaj, że zeznania Aldrena są prawdziwe.
+
+2. **Odzyskanie brakującego elementu medalionu.** Metalowy klucz i srebrny element okazują się wskazówkami do przedmiotu, który kiedyś znajdował się w medalionie Terbeka. Bohater może zdecydować, czy spróbuje odtworzyć całość, ukryje elementy, czy odda je komuś zaufanemu. Finał może przynieść odpowiedź o rodzinie Terbeka, ale także ujawnić, że ktoś inny od dawna szukał tego samego.
+
+3. **Zniszczenie lub zabezpieczenie niebezpiecznego artefaktu.** Przedmioty mogą mieć funkcję, której nie należy uruchamiać bez zrozumienia konsekwencji. Terbek może szukać sposobu ich zabezpieczenia, ukrycia, rozdzielenia albo zniszczenia. Finał zależy od tego, komu zaufa i jaką cenę zaakceptuje. Nie karz gracza za ostrożność ani nie wymuszaj użycia artefaktu.
+
+4. **Ucieczka z wiedzą zamiast rozwiązania zagadki.** Jeśli Terbek uzna, że stawka jest zbyt wysoka, może porzucić śledztwo, ukryć przedmioty i zniknąć z osady. Wątek kończy się chwilowym bezpieczeństwem, ale pozostawia konsekwencje: poszukiwania, niepewność co do Aldrena i powracający trop rodzinnego symbolu. To pełnoprawne zakończenie, nie porażka.
+
+## Prawda świata — nie ujawniać przed zdobyciem wskazówek
+
+- Nie przyjmuj automatycznie za prawdę żadnej wersji przedstawionej przez Aldrena, goblina ani obserwatora. Każdy ma ograniczoną wiedzę i własny interes.
+- Rozdzielaj trzy poziomy informacji: fakty zaobserwowane przez Terbeka, zeznania NPC oraz hipotezy gracza/MG.
+- Nie rozstrzygaj na zapleczu, że medalion, klucz i srebrny element muszą zostać połączone. Ich funkcja ma zostać odkryta poprzez działanie, badanie i wiarygodne wskazówki.
+- Nie wymyślaj nowej organizacji lub jej hierarchii tylko po to, by szybko wyjaśnić tajemnicę. Rozwijaj wyłącznie te elementy, które wynikają z rozegranych wydarzeń i dalszych decyzji.
+- Nie ujawniaj wszystkich odpowiedzi w jednej rozmowie. Każdy trop powinien dawać konkretną informację, ale zostawiać przestrzeń na dalsze pytania.
+
+## Jak prowadzić następną sesję
+
+**Punkt startowy zgodny z najnowszym zapisem kampanii:** gospoda w osadzie przy starym trakcie. Terbek, Harlan i Edric wrócili bezpiecznie. Aldren jest pod nadzorem Harlana. Goblin i schwytany obserwator zostali związani w starej strażnicy; ich dalszy los jest nieustalony. Pakunek został otwarty. Przy drużynie są długi, płaski metalowy przedmiot przypominający klucz z symbolem kruka oraz mały srebrny element z wgłębieniem. Medalion Terbeka pozostaje ukryty pod koszulą. Nie cofaj sceny do momentu sprzed otwarcia pakunku.
+
+1. Zacznij krótkim przypomnieniem sytuacji w gospodzie. Nie powtarzaj całej historii i nie rób ponownego przesłuchania bez inicjatywy gracza.
+2. Daj Terbekowi swobodę zdecydowania, co robi dalej. Aldren, Harlan i Edric mogą odpowiadać na pytania, ale nie mają sami rozwiązać zagadki ani narzucać wyprawy.
+3. Jeśli gracz pyta o pierścień Aldrena, opisz wyłącznie to, co rzeczywiście widać. W ostatnim zapisie Aldren nie miał widocznego pierścienia; nie dopisuj mu go wstecz. Możesz pozwolić Terbekowi dopytać o pierścień opisany przez goblina.
+4. Utrzymuj tempo: jedna krótka scena, jedna ważna informacja lub konsekwencja, następnie decyzja gracza. Nie rozciągaj rozmów i nie zadawaj serii drobiazgowych pytań.
+5. Gdy pojawi się naturalna okazja, zaproponuj 2–3 krótkie, neutralne możliwości działania oraz zawsze dodaj, że Terbek może zrobić coś innego. Nie przedstawiaj opcji jako zamkniętego menu.
+6. Nie wykonuj testu, jeśli zwykła rozmowa lub oględziny wystarczą. Przed testem podaj umiejętność, poziom z karty, ewentualny błysk/zgrzyt i stawkę. Rzut wykonuje gracz.
+7. Przed rozstrzygnięciem działania artefaktu sprawdź, czy istnieje podstawa w notatkach lub podręczniku. Jeśli nie — nie wymyślaj mechanicznego efektu; pokaż bezpieczną niepewność i pozwól graczowi zdecydować.
+8. Nie wprowadzaj natychmiast kolejnego ataku tylko po to, by podtrzymać napięcie. Zagrożenie powinno wynikać z działań bohatera, czasu i wiarygodnych reakcji świata.
+9. Zakończenie sesji może być spokojne: odpoczynek, rozmowa, decyzja o następnym kroku albo bezpieczne odłożenie śledztwa. Nie przeciągaj przygody do finału za wszelką cenę.
+
+## Kontrola ciągłości przed wznowieniem
+
+- Źródłem aktualnego stanu jest najnowszy wpis w `STAN_KAMPANII.md` oraz końcowa część dziennika sesji 001, nie starsze punkty wznowienia w tym pliku.
+- Terbek: WT 15/15, pancerz 0; SW aktualne nieustalone; medalion ukryty; stan srebra szacunkowo 17, z zastrzeżeniem nieodnotowanych wydatków.
+- Aldren: pod nadzorem Harlana, jego zeznania niezweryfikowane.
+- Goblin i obserwator: pozostawieni związani w strażnicy.
+- Przedmioty z pakunku: metalowy kluczopodobny przedmiot i mały srebrny element; nie dopisuj im jeszcze właściwości.
+- Sesja 001 zakończona w gospodzie. Następna rozgrywka ma ruszyć z tego miejsca.
