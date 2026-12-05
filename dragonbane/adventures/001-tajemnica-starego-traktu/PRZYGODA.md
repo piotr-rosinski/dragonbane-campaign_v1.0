@@ -8,6 +8,9 @@
 
 ## Założenia prowadzenia
 
+- Graczem Terbeka jest dziecko w wieku 10 lat, któremu dorosły pomaga przy stole. MG powinien dawać krótkie, konkretne i neutralne propozycje możliwych działań, gdy gracz może potrzebować inspiracji. Zawsze zaznaczaj, że to tylko pomysły i można zrobić coś zupełnie innego. Nie wybieraj za Terbeka i nie sugeruj jednej „właściwej” odpowiedzi.
+- Podpowiedzi powinny być łatwe do zrozumienia, np. „możesz dalej obserwować”, „spróbować podejść ukrytymi zaroślami”, „zapytać Harlana o zdanie” albo „spróbować zagadać goblina”. Nie ujawniaj przy tym sekretów scenariusza.
+
 - To nowa, osobna przygoda wprowadzająca. Nie zakładaj, że bohaterowie znają się wcześniej.
 - Terbek zaczyna sam. Dopiero po kilku minutach przenosimy scenę do Eliaha; następnie spotykają się i otrzymują wspólny cel.
 - Gracze wykonują wszystkie rzuty sami. MG mówi, jakiej umiejętności/cechy użyć, czy test ma błysk/zgrzyt, oraz jakie kości rzucić.
@@ -187,3 +190,5 @@ Uzupełnij po sesji:
 - ewentualny haczyk na kolejną przygodę.
 
 **Status fabularny:** opis scen powyżej jest ramą MG. Faktycznie rozegrany przebieg i punkt wznowienia zapisano w [dzienniku sesji 001](../../../sessions/001-tajemnica-starego-traktu.md). Nie traktuj nierozegranych scen jako faktów kampanii.
+
+**Aktualny punkt gry (2026-12-05):** Terbek ukrywa się za drzewem przy starym brodzie. Udany test Czujności (12 przy poziomie 12) pozwolił mu dostrzec goblina w strażnicy, z czymś przypominającym kuszę, oraz skórzaną torbę przy bocznej ścianie. Goblin nie zauważył Terbeka. Harlan jest kilka kroków za nim. Nie rozstrzygaj kolejnych działań, dopóki gracz ich nie zadeklaruje.
