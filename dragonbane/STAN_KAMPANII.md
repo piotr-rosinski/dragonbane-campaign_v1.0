@@ -167,3 +167,17 @@ Ten wpis jest najnowszy i zastępuje wcześniejsze punkty wznowienia.
 - **DO USTALENIA:** tożsamość zleceniodawcy i odbiorcy, prawdziwość nazw organizacji, zawartość pakunku oraz związek symbolu z medalionem.
 
 **Następny krok:** Terbek może zdecydować o otwarciu pakunku lub dalszym postępowaniu z więźniami. Nie rozstrzygaj za gracza.
+
+
+---
+
+## Stan po zakończeniu sesji 001 (2026-12-05)
+
+- **Miejsce:** gospoda w osadzie przy starym trakcie.
+- **Sesja 001:** zakończona na dziś; drużyna wróciła bezpiecznie z okolic starej strażnicy.
+- **Obecni:** Terbek, Harlan, Edric oraz Aldren pod nadzorem Harlana.
+- **Pozostawieni:** goblin i schwytany obserwator pozostali związani w starej strażnicy; ich dalszy los nieustalony.
+- **Terbek:** WT 15/15, pancerz 0; medalion ukryty pod koszulą; szacunkowo 17 srebrników, jeśli nie było nieodnotowanych wydatków.
+- **Pakunek:** otwarty; zawiera długi, płaski metalowy przedmiot przypominający klucz z symbolem kruka oraz mały srebrny element z wgłębieniem, który mógł pasować do większego przedmiotu. Oba elementy zabezpieczone przy drużynie.
+- **Aldren:** twierdzi, że miał odebrać pakunek i przekazać go dalej; instrukcje dostawał od nieznanego człowieka przez wiadomości w umówionych miejscach. Nie potwierdzono prawdziwości tych słów.
+- **Punkt wznowienia:** gospoda; drużyna może odpocząć. Dalsze decyzje dotyczące Aldrena, więźniów i przedmiotów pozostają dla gracza.
