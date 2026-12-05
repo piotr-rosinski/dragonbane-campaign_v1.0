@@ -192,3 +192,14 @@ Uzupełnij po sesji:
 **Status fabularny:** opis scen powyżej jest ramą MG. Faktycznie rozegrany przebieg i punkt wznowienia zapisano w [dzienniku sesji 001](../../../sessions/001-tajemnica-starego-traktu.md). Nie traktuj nierozegranych scen jako faktów kampanii.
 
 **Aktualny punkt gry (2026-12-05):** Terbek ukrywa się za drzewem przy starym brodzie. Udany test Czujności (12 przy poziomie 12) pozwolił mu dostrzec goblina w strażnicy, z czymś przypominającym kuszę, oraz skórzaną torbę przy bocznej ścianie. Goblin nie zauważył Terbeka. Harlan jest kilka kroków za nim. Nie rozstrzygaj kolejnych działań, dopóki gracz ich nie zadeklaruje.
+
+
+---
+
+## Aktualizacja rozegranej sceny — walka przy brodzie (2026-12-05)
+
+Opis poniżej jest zapisem faktycznego przebiegu, nie planem scenariusza. Zastępuje wcześniejszy punkt aktualny, w którym Terbek dopiero obserwował strażnicę.
+
+Terbek spłoszył goblina przy próbie otwarcia tylnych drzwi, uciekł do Harlana i zaproponował wspólny atak. Harlan ukrył się za pniem, a Terbek pokazał się goblinowi, by skupić na sobie jego uwagę. W uproszczonym ustaleniu inicjatywy rzutem k10 Terbek uzyskał 2. Terbek odskoczył w stronę Harlana; Harlan zaatakował od tyłu i w narracji MG trafił, ale brak zapisanego rzutu/obrażeń. Terbek trafił goblina nożem (Noże 14, rzut 4). Rzut na obrażenia wykonany na polecenie MG: k10 = 1; kość i modyfikator wymagają sprawdzenia, zanim obrażenia zostaną ostatecznie rozliczone.
+
+Goblin jest ranny, nadal walczy i ma krótki miecz. Nie traktować go jak potwora; może walczyć, uciec, poddać się lub negocjować zależnie od sytuacji. Terbek wykonał już atak w bieżącej rundzie. Sesja jest w toku.
