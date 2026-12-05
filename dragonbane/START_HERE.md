@@ -26,7 +26,7 @@
 
 ## Gdzie są pełne dane?
 
-- Bohaterowie: `../characters/player-characters/<id>/character.md`
+- Bohaterowie: `../characters/player-characters/<id>/character.md` (ID Terbeka: `terbek`, plik: `../characters/player-characters/terbek/character.md`).
 - Wspólny rejestr NPC (starszy): `../characters/npcs.md`
 - NPC wspólni dla świata: `../characters/npcs/`
 - Historia i świat (starsze notatki): `../campaign/story.md`, `../campaign/world.md`, `../campaign/quests.md`
