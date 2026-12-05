@@ -85,7 +85,7 @@ Nie dotyczy na obecnym etapie tworzenia Złodzieja; do uzupełnienia, jeśli zas
 ## Osobowość i motywacje
 
 - **Charakter:** Nieufny i ostrożny. Terbek trzyma innych na dystans, obserwuje otoczenie i niechętnie zdradza swoje sekrety.
-- **Ideał:** Wolność. Nie chce, by ktokolwiek go kontrolował ani ponownie zamknął w klatce.
+- **Główna motywacja:** Odkrycie prawdy o skradzionym rodzinnym przedmiocie oraz własnym pochodzeniu. Terbek chce zrozumieć, kim byli jego rodzice, skąd pochodzi jego rodzina i dlaczego jego przeszłość była przed nim ukrywana.
 - **Największy strach:** Zdrada. Boi się, że ktoś, komu zaufa, wykorzysta go lub wbije mu nóż w plecy.
 - **Wada:** Brak zdecydowania. Zbyt długo rozważa możliwe zagrożenia i boi się podjąć złą decyzję.
 - **Zachowanie w niebezpieczeństwie:** Blefuje i udaje, że ma wszystko pod kontrolą. Walczy tylko w ostateczności.
@@ -93,13 +93,17 @@ Nie dotyczy na obecnym etapie tworzenia Złodzieja; do uzupełnienia, jeśli zas
 
 ## Historia bohatera
 
-Terbek wychował się na ulicach, gdzie nauczył się kraść, oszukiwać i przetrwać dzięki sprytowi. Podczas jednej z kradzieży zabrał niewielki przedmiot, nie wiedząc, czym naprawdę jest ani jakie ma znaczenie. Od tamtej pory ścigają go nieznani prześladowcy. Czasami dostrzega tajemniczą sylwetkę w tłumie, lecz nie wie, kto za nim podąża ani czy stoi za tym jedna osoba, czy większa grupa.
+Terbek został porzucony jako małe dziecko. Nie zna swoich rodziców ani powodów, dla których go zostawiono. Później przygarnął go człowiek związany z półświatkiem. Nie był to bezinteresowny opiekun — szybko zauważył, że Terbek może być użyteczny. Wykorzystywał go do kradzieży i zdobywania pieniędzy, ucząc go przy tym złodziejskiego fachu, oszustwa oraz sposobów unikania niebezpieczeństw. Nie chciał rozmawiać o prawdziwych rodzicach Terbeka ani o jego pochodzeniu.
+
+W końcu opiekun został aresztowany, a Terbek musiał radzić sobie sam. Człowiek ten jednak przeżył i nadal może kiedyś pojawić się na drodze Terbeka — nie wiadomo, czy wciąż przebywa w więzieniu, czy zdołał odzyskać wolność. Ich przeszłość pozostaje trudna: opiekun go wykorzystywał, ale to właśnie od niego Terbek nauczył się wielu umiejętności, które pozwoliły mu przetrwać.
+
+Terbek ukradł rodzinny przedmiot świadomie, ponieważ liczył, że jego pochodzenie lub widniejący na nim znak pomogą mu dowiedzieć się czegoś o własnej rodzinie. Nie zna jednak pełnego znaczenia przedmiotu. Po kradzieży zwrócił na siebie uwagę niebezpiecznych ludzi. Od tamtej pory ścigają go nieznani prześladowcy. Czasami dostrzega tajemniczą sylwetkę w tłumie, lecz nie wie, kto za nim podąża ani czy stoi za tym jedna osoba, czy większa grupa.
 
 W przeszłości Terbek miał dawnego przyjaciela z ulicy, który uratował mu życie, ryzykując własnym bezpieczeństwem. Później na jego drodze pojawił się tajemniczy wędrowiec. Pomógł Terbekowi, a następnie zniknął bez wyjaśnień. Terbek nie wie, kim był ani dlaczego mu pomógł.
 
-**Główny cel:** Zachować wolność, przetrwać i uniknąć prześladowców. Z czasem chce również odkryć prawdę o skradzionym przedmiocie.
+**Główny cel:** Odkryć prawdę o skradzionym rodzinnym przedmiocie i własnym pochodzeniu, a także dowiedzieć się, dlaczego ktoś ukrywał przed nim jego przeszłość.
 
-**Tajemnice pozostawione do odkrycia:** Prawdziwa natura i znaczenie skradzionego przedmiotu; tożsamość oraz motywy prześladowców; tożsamość i zamiary tajemniczego wędrowca.
+**Tajemnice pozostawione do odkrycia:** Tożsamość i los prawdziwych rodziców Terbeka; powód jego porzucenia; znaczenie rodzinnego przedmiotu; tożsamość oraz motywy prześladowców; dalsze losy dawnego opiekuna; tożsamość i zamiary tajemniczego wędrowca.
 
 ## Charakterystyczne przedmioty
 
@@ -126,3 +130,4 @@ Do uzupełnienia.
 | 2026-12-04 | Wybrano zdolność heroiczną Cios w plecy. |
 | 2026-12-04 | Wybrano zestaw wyposażenia Złodzieja nr 2; gracz wykonał rzuty: 5 racji żywności i 10 srebrnych monet. |
 | 2026-12-04 | Wybrano tajemniczy talizman jako pamiątkę Terbeka. |
+| 2026-12-05 | Zmieniono główną motywację Terbeka: chce odkryć prawdę o skradzionym rodzinnym przedmiocie i własnym pochodzeniu. Ustalono, że został porzucony jako małe dziecko, a następnie przygarnięty i wykorzystywany przez człowieka z półświatka, który nauczył go złodziejskiego fachu. Opiekun został aresztowany, ale przeżył i może powrócić w przyszłości. |
