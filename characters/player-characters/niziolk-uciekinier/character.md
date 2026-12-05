@@ -93,17 +93,51 @@ Nie dotyczy na obecnym etapie tworzenia Złodzieja; do uzupełnienia, jeśli zas
 
 ## Historia bohatera
 
-Terbek został porzucony jako małe dziecko. Nie zna swoich rodziców ani powodów, dla których go zostawiono. Później przygarnął go człowiek związany z półświatkiem. Nie był to bezinteresowny opiekun — szybko zauważył, że Terbek może być użyteczny. Wykorzystywał go do kradzieży i zdobywania pieniędzy, ucząc go przy tym złodziejskiego fachu, oszustwa oraz sposobów unikania niebezpieczeństw. Nie chciał rozmawiać o prawdziwych rodzicach Terbeka ani o jego pochodzeniu.
+### Dziecko bez przeszłości
 
-W końcu opiekun został aresztowany, a Terbek musiał radzić sobie sam. Człowiek ten jednak przeżył i nadal może kiedyś pojawić się na drodze Terbeka — nie wiadomo, czy wciąż przebywa w więzieniu, czy zdołał odzyskać wolność. Ich przeszłość pozostaje trudna: opiekun go wykorzystywał, ale to właśnie od niego Terbek nauczył się wielu umiejętności, które pozwoliły mu przetrwać.
+Terbek został porzucony jako małe dziecko. Nie zna swoich prawdziwych rodziców ani powodów, dla których go zostawiono. Nie otrzymał odpowiedzi na pytania o rodzinę i pochodzenie. Ta luka w jego przeszłości z czasem stała się jednym z najważniejszych pytań jego życia.
 
-W zamieszaniu po aresztowaniu opiekuna Terbek ukradł pilnie strzeżony, zapieczętowany dokument. Postanowił go otworzyć. Zawarte w nim informacje naprowadziły go na trop rodzinnego przedmiotu, o którego istnieniu i znaczeniu wcześniej nie wiedział. To właśnie dzięki dokumentowi dowiedział się o przedmiocie, który później ukradł — nie dla pieniędzy, lecz w nadziei na poznanie prawdy o swoim pochodzeniu. Na pieczęci dokumentu znajdował się symbol podobny do znaku związanego z rodzinnym przedmiotem. Terbek nie zna jeszcze pełnego znaczenia ani dokumentu, ani przedmiotu. Po kradzieży zwrócił na siebie uwagę niebezpiecznych ludzi. Od tamtej pory ścigają go nieznani prześladowcy. Czasami dostrzega tajemniczą sylwetkę w tłumie, lecz nie wie, kto za nim podąża ani czy stoi za tym jedna osoba, czy większa grupa.
+### Opiekun z półświatka
 
-W przeszłości Terbek miał dawnego przyjaciela z ulicy, który uratował mu życie, ryzykując własnym bezpieczeństwem. Później na jego drodze pojawił się tajemniczy wędrowiec. Pomógł Terbekowi, a następnie zniknął bez wyjaśnień. Terbek nie wie, kim był ani dlaczego mu pomógł.
+Później przygarnął go człowiek związany z półświatkiem. Nie była to opieka bezinteresowna. Dorosły szybko dostrzegł, że Terbek może przynosić mu korzyści, i zaczął wykorzystywać go do kradzieży oraz zdobywania pieniędzy. Przy okazji nauczył go złodziejskiego fachu, oszustwa i sposobów unikania niebezpieczeństw.
+
+Opiekun nie chciał rozmawiać o prawdziwych rodzicach Terbeka ani wyjaśniać, skąd chłopiec pochodzi. Terbek nauczył się więc przetrwania, ale nie dostał odpowiedzi, których szukał.
+
+### Aresztowanie i zapieczętowany dokument
+
+W końcu opiekun został aresztowany. Przeżył, ale nie wiadomo, czy nadal przebywa w więzieniu, czy później odzyskał wolność. Może jeszcze kiedyś pojawić się na drodze Terbeka.
+
+W zamieszaniu po aresztowaniu Terbek wykorzystał okazję i ukradł zapieczętowany dokument, który opiekun wyraźnie pilnie strzegł. Terbek zdecydował się go otworzyć. Znalazł w nim informacje, dzięki którym dowiedział się o istnieniu rodzinnego przedmiotu, a także uzyskał trop prowadzący do niego. Symbol na pieczęci dokumentu przypominał znak związany z tym przedmiotem.
+
+### Kradzież, która zmieniła kierunek jego życia
+
+Terbek później ukradł rodzinny przedmiot. Nie zrobił tego dla pieniędzy ani zwykłej korzyści. Wiedział o nim dzięki dokumentowi i liczył, że sam przedmiot pomoże mu odkryć prawdę o rodzinie oraz własnym pochodzeniu. Nadal nie rozumie w pełni znaczenia ani dokumentu, ani przedmiotu.
+
+Po tej kradzieży zwrócił na siebie uwagę niebezpiecznych ludzi. Od tamtej pory ścigają go nieznani prześladowcy. Czasami dostrzega tajemniczą sylwetkę w tłumie, lecz nie wie, kto za nim podąża ani czego od niego chce.
+
+### Ludzie, których spotkał
+
+W przeszłości Terbek miał przyjaciela z ulicy, który uratował mu życie, ryzykując własnym bezpieczeństwem. Nie wiadomo jeszcze, gdzie ten przyjaciel jest teraz ani czy ich drogi ponownie się skrzyżują.
+
+Na jego drodze pojawił się również tajemniczy wędrowiec. Pomógł Terbekowi, a potem zniknął bez wyjaśnień. Terbek nie zna jego tożsamości ani motywów.
+
+### Kim jest Terbek dzisiaj
+
+Terbek jest nieufny i ostrożny. Trzyma innych na dystans, obserwuje otoczenie i niechętnie zdradza swoje sekrety. Najbardziej boi się zdrady. Kiedy grozi mu niebezpieczeństwo, woli blefować i udawać, że panuje nad sytuacją; walczy dopiero w ostateczności. Zdarza mu się zbyt długo analizować zagrożenia, ponieważ boi się podjąć złą decyzję.
+
+Jego najważniejszym celem jest odkrycie prawdy: kim byli jego rodzice, dlaczego go porzucili, co naprawdę oznacza rodzinny przedmiot i dlaczego ktoś ukrywał przed nim jego przeszłość.
+
+### Tajemnice pozostawione do odkrycia
+
+- Kim byli prawdziwi rodzice Terbeka i dlaczego go porzucili?
+- Co dokładnie oznacza symbol na pieczęci dokumentu i jego związek z rodzinnym przedmiotem?
+- Kto był właścicielem rodzinnego przedmiotu i dlaczego był tak ważny?
+- Kto ściga Terbeka po kradzieży i czego chce?
+- Co stało się z opiekunem po aresztowaniu?
+- Czy dawny przyjaciel z ulicy nadal żyje i gdzie teraz przebywa?
+- Kim był tajemniczy wędrowiec i dlaczego pomógł Terbekowi?
 
 **Główny cel:** Odkryć prawdę o skradzionym rodzinnym przedmiocie i własnym pochodzeniu, a także dowiedzieć się, dlaczego ktoś ukrywał przed nim jego przeszłość.
-
-**Tajemnice pozostawione do odkrycia:** Tożsamość i los prawdziwych rodziców Terbeka; powód jego porzucenia; znaczenie rodzinnego przedmiotu; tożsamość oraz motywy prześladowców; dalsze losy dawnego opiekuna; tożsamość i zamiary tajemniczego wędrowca.
 
 ## Charakterystyczne przedmioty
 
@@ -130,5 +164,5 @@ Do uzupełnienia.
 | 2026-12-04 | Wybrano zdolność heroiczną Cios w plecy. |
 | 2026-12-04 | Wybrano zestaw wyposażenia Złodzieja nr 2; gracz wykonał rzuty: 5 racji żywności i 10 srebrnych monet. |
 | 2026-12-04 | Wybrano tajemniczy talizman jako pamiątkę Terbeka. |
-| 2026-12-05 | Zmieniono główną motywację Terbeka: chce odkryć prawdę o skradzionym rodzinnym przedmiocie i własnym pochodzeniu. Ustalono, że został porzucony jako małe dziecko, a następnie przygarnięty i wykorzystywany przez człowieka z półświatka, który nauczył go złodziejskiego fachu. Opiekun został aresztowany, ale przeżył i może powrócić w przyszłości. | 
+| 2026-12-05 | Zmieniono główną motywację Terbeka: chce odkryć prawdę o skradzionym rodzinnym przedmiocie i własnym pochodzeniu. Ustalono, że został porzucony jako małe dziecko, a następnie przygarnięty i wykorzystywany przez człowieka z półświatka, który nauczył go złodziejskiego fachu. Opiekun został aresztowany, ale przeżył i może powrócić w przyszłości. |
 | 2026-12-05 | Dodano wydarzenie po aresztowaniu opiekuna: Terbek ukradł i otworzył zapieczętowany dokument. Informacje z dokumentu naprowadziły go na rodzinny przedmiot, który później ukradł świadomie, aby poznać prawdę o swoim pochodzeniu. Symbol na pieczęci przypominał znak związany z przedmiotem. |
