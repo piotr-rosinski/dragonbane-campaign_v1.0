@@ -4,11 +4,11 @@
 - **Drużyna:** Terbek (samotnie; Eliah i Boreched nie uczestniczą w tej sesji)
 - **Miejsce rozpoczęcia:** gospoda w niewielkiej osadzie przy starym trakcie
 - **Czas w świecie:** chłodny poranek; dokładna data i godzina DO USTALENIA
-- **Miejsce zakończenia:** ta sama gospoda — scena w toku, gra wstrzymana
+- **Miejsce wznowienia:** okolice starego brodu, ukrycie za drzewem naprzeciw opuszczonej strażnicy — scena w toku, gra wstrzymana
 
 ## Streszczenie
 
-Terbek rozpoczął przygodę samotnie w gospodzie przy starym trakcie. Do gospody wpadł Harlan, szukający zaginionego posłańca Edrica, ostatnio widzianego przy starym brodzie. Terbek zaoferował, że zna las i może poprowadzić poszukiwania. Po negocjacji uzgodnili zapłatę 7 srebrników: 5 za odnalezienie Edrica i 2 za odzyskanie przesyłki. Harlan wyszedł przygotować konia, a Terbek pozostał, by dokończyć piwo. Wcześniej Terbek zauważył pod ławą sakiewkę, ale nie zdołał niepostrzeżenie jej przyciągnąć i podnieść. Ostatecznie podniósł ją otwarcie; woźnica zwrócił na to uwagę, lecz nie doszło do konfrontacji. W sakiewce znalazł 8 miedzianych monet i złożony skrawek papieru. Przed odczytaniem kartki próbował sprawdzić, czy ktoś go obserwuje, ale test Czujności zakończył się porażką. Nie wie, czy ktoś go obserwuje; zauważył jedynie, że woźnica zerka w jego stronę.
+Terbek rozpoczął przygodę samotnie w gospodzie przy starym trakcie. Przyjął zlecenie Harlana: odnaleźć zaginionego posłańca Edrica i odzyskać przesyłkę. Wynegocjował 7 srebrników (5 za odnalezienie Edrica i 2 za przesyłkę). W gospodzie zabrał sakiewkę, w której było 8 miedzianych monet i skrawek papieru. Po drodze przeczytał kartkę: zachowany tekst brzmi „…przy brodzie. Nie wolno mu oddać przesyłki. Jeśli zapyta o znak, powiedz, że kruk odleciał.”; dopisek na dole: „…przed następnym świtem.” Terbek skojarzył słowo „kruk” z symbolem na rodzinnym medalionie. Przy brodzie dostrzegł z ukrycia goblina-zwiadowcę w opuszczonej strażnicy oraz skórzaną torbę przy bocznej ścianie. Goblin nie zauważył Terbeka.
 
 ## Przebieg wydarzeń
 
@@ -21,21 +21,25 @@ Terbek rozpoczął przygodę samotnie w gospodzie przy starym trakcie. Do gospod
 7. Terbek zaproponował 7 srebrników. Po wyjaśnieniu, że chodzi o siedem, a nie siedemset, Harlan zgodził się: 5 srebrników za odnalezienie Edrica i 2 dodatkowe za odzyskanie przesyłki.
 8. Harlan wyszedł przygotować konia i czekać przy stajni. Terbek został w gospodzie, by dokończyć piwo.
 9. Terbek sprawdził zawartość sakiewki. Znalazł 8 miedzianych monet, mały złożony skrawek papieru i zaschnięte błoto na dnie. Kartka nie została jeszcze przeczytana.
-10. Terbek rozejrzał się, by sprawdzić, czy ktoś go obserwuje. Test Czujności (poziom 12) — wynik 19, porażka. Nie ustalono, czy ktoś rzeczywiście go obserwuje. Woźnica nadal jest w pobliżu i zerka w stronę Terbeka.
+10. Terbek dopił piwo i wyszedł do stajni, gdzie czekał Harlan z koniem. Harlan zapytał, czy Terbek zna okolice; Terbek potwierdził, że bardzo dobrze.
+11. W drodze Terbek poprosił Harlana, by jechał nieco przodem, a sam w tyle odczytał kartkę z sakiewki. Odczytał fragment: „…przy brodzie. Nie wolno mu oddać przesyłki. Jeśli zapyta o znak, powiedz, że kruk odleciał.” Na dole był dopisek: „…przed następnym świtem.” Terbek skojarzył kruka z symbolem na rodzinnym medalionie.
+12. Terbek dogonił Harlana i jechali dalej razem. Zapytał o woźnicę z gospody, który się na niego spoglądał. Harlan nie zna go osobiście; powiedział, że woźnicę chyba nazywają Bren i że przewozi towary między osadami. Terbek uznał jego spojrzenie za dziwne i zasugerował ostrożność.
+13. Przy brodzie Harlan zatrzymał się, gdy w opuszczonej strażnicy coś poruszyło się w oknie. Terbek odszedł w ukrycie za drzewo i wykonał test Czujności 12 — wynik 12, sukces. Dostrzegł niewielką humanoidalną sylwetkę, prawdopodobnie goblina, z czymś przypominającym kuszę. Zauważył też skórzaną torbę przy bocznej ścianie strażnicy. Goblin nie zauważył Terbeka.
 
 ## Decyzje graczy
 
 - Terbek zdecydował się podjąć zlecenie Harlana.
 - Wynegocjował łączną zapłatę 7 srebrników, z czego 2 są uzależnione od odzyskania przesyłki.
 - Terbek zabrał sakiewkę leżącą pod ławą.
-- Terbek nie przeczytał jeszcze znalezionego skrawka papieru.
+- Terbek przeczytał skrawek papieru; jego treść została odnotowana w przebiegu wydarzeń.
 
 ## Testy, walka i konsekwencje
 
 | Sytuacja | Bohater / NPC | Test / rzut | Wynik | Konsekwencja |
 |---|---|---|---|---|
 | Niepostrzeżone przyciągnięcie i podniesienie sakiewki | Terbek | Zwinne palce 14; rzut k20 = 15 | Porażka | Sakiewka zaszurała o podłogę; woźnica zwrócił uwagę na Terbeka |
-| Sprawdzenie, czy ktoś obserwuje Terbeka | Terbek | Czujność 12; rzut k20 = 19 | Porażka | Terbek nie potrafi stwierdzić, czy ktoś go obserwuje; woźnica zerka w jego stronę |
+| Sprawdzenie, czy ktoś obserwuje Terbeka w gospodzie | Terbek | Czujność 12; rzut k20 = 19 | Porażka | Terbek nie potrafi stwierdzić, czy ktoś go obserwuje; woźnica zerka w jego stronę |
+| Obserwacja strażnicy z ukrycia | Terbek | Czujność 12; rzut k20 = 12 | Sukces | Terbek dostrzega goblina z czymś przypominającym kuszę i skórzaną torbę przy bocznej ścianie; sam pozostaje niezauważony |
 
 ## Stan bohaterów na koniec
 
@@ -47,7 +51,7 @@ Terbek rozpoczął przygodę samotnie w gospodzie przy starym trakcie. Do gospod
 
 - **Harlan** — mężczyzna szukający zaginionego posłańca Edrica. Zlecił Terbekowi pomoc. Uzgodniona zapłata: 5 srebrników za odnalezienie Edrica oraz 2 dodatkowe za odzyskanie przesyłki. Wyszedł przygotować konia; czeka przy stajni.
 - **Edric** — zaginiony posłaniec. Według Harlana ostatnio widziany przy starym brodzie. Dalsze informacje nieznane.
-- **Woźnica** — siedzi przy drzwiach gospody. Zwrócił uwagę na sakiewkę i Terbeka; jego intencje nieznane.
+- **Woźnica (prawdopodobnie Bren)** — przewozi towary między osadami i bywa w gospodzie. Zwrócił uwagę na Terbeka; Harlan nie zna go osobiście. Jego intencje nieznane.
 - **Gospoda w osadzie przy starym trakcie** — miejsce rozpoczęcia przygody.
 
 ## Łupy, ekwipunek i nagrody
@@ -71,7 +75,7 @@ Terbek rozpoczął przygodę samotnie w gospodzie przy starym trakcie. Do gospod
 
 - **Aktywny:** odnalezienie Edrica przy starym brodzie.
 - **Aktywny:** odzyskanie przesyłki, za którą Harlan obiecał dodatkowe 2 srebrniki.
-- **Aktywny / nierozstrzygnięty:** zawartość skrawka papieru z sakiewki.
+- **Aktywny / nierozstrzygnięty:** znaczenie wiadomości ze skrawka papieru i wzmianki o kruku.
 - **Nierozstrzygnięty:** czy woźnica podejrzewa Terbeka o kradzież sakiewki.
 
 ## Zmiany do naniesienia w archiwum
@@ -79,7 +83,7 @@ Terbek rozpoczął przygodę samotnie w gospodzie przy starym trakcie. Do gospod
 - [ ] Karta Terbeka — rozważyć dopisanie 8 miedziaków i skrawka papieru po potwierdzeniu, że je zatrzymuje.
 - [ ] Profile NPC — Harlan/Edric tylko jeśli staną się ważnymi, powracającymi postaciami.
 - [ ] Indeks NPC — aktualizować, jeśli NPC powrócą.
-- [x] Stan kampanii — punkt wznowienia w gospodzie, przed odczytaniem kartki.
+- [x] Stan kampanii — punkt wznowienia przy starym brodzie, przed dalszym działaniem wobec strażnicy.
 - [ ] Świat / lokacje / zadania — po uzyskaniu nowych informacji.
 
 ## Punkt wznowienia
