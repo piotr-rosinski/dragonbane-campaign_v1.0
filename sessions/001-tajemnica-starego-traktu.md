@@ -146,3 +146,37 @@ Edric powiedział, że ma dostarczyć przesyłkę przed następnym świtem. Mia�
 Terbek i Harlan są wewnątrz opuszczonej strażnicy. Edric został uwolniony, jest osłabiony i ma rozciętą wargę. Goblin pozostaje na zewnątrz, nieprzytomny i związany. Torba z nienaruszonym pakunkiem leży przy koniach. Edric właśnie zapytał, czy pieczęć jest cała i czy pakunek był otwierany; Terbek już wcześniej potwierdził, że pieczęć jest cała. Ostatnie pytanie Terbeka brzmiało: „co tam do cholery jest w środku?”, na co Edric odpowiedział, że sam nie wie, miał nie otwierać pakunku i musi go dostarczyć przed następnym świtem. Terbek przypomniał sobie treść kartki „czekaj na znak / kruk odleciał”.
 
 **Następna scena:** Edric i Harlan czekają na reakcję Terbeka po tym, jak przypomniał sobie wiadomość o znaku. Nie rozstrzygaj, co Terbek mówi lub robi.
+
+---
+
+## Dalszy ciąg sesji — przesłuchanie goblina i trop Kruka (2026-12-05)
+
+Ten wpis jest najnowszym zapisem rozegranych wydarzeń i zastępuje wcześniejsze punkty wznowienia.
+
+Po odnalezieniu Edrica, odzyskaniu torby i wypłaceniu Terbekowi przez Harlana uzgodnionej nagrody **7 srebrników** Terbek wyraził obawy, że przesyłka może być niebezpieczna. Zdecydował, że przed oddaniem jej odbiorcy trzeba dowiedzieć się więcej. Edric potwierdził, że nie zna odbiorcy; miał spotkać go przy rozwidleniu traktu i rozpoznać po umówionym znaku. Człowiek, który przekazał Edricowi pakunek, miał ciemny płaszcz i rękawiczki, był raczej szczupły, mówił spokojnym, stanowczym głosem. Edric nie zapamiętał dobrze jego twarzy i nie potrafi potwierdzić, czy to ta sama osoba, która wynajęła goblina.
+
+Terbek obejrzał pakunek bez naruszania pieczęci. Jest mniej więcej wielkości grubego bochenka chleba, ciężki, o dość regularnym kształcie; przy poruszaniu coś delikatnie przesuwa się w środku. Nie słychać brzęku metalu ani chlupotania płynu. Jedna krawędź jest twardsza, druga nieco bardziej miękka. Pakunek owinięty jest ciemną tkaniną dobrej jakości, miejscami zabrudzoną, i mocno związany starannie wykonanym sznurkiem. Pieczęć z ciemnoczerwonego wosku jest nienaruszona.
+
+Na pieczęci znajduje się kruk z rozłożonymi skrzydłami, podobny do rysunku w notesie. Pod krukiem widnieje dodatkowy znak przypominający półksiężyc lub zakrzywiony pazur. Terbek porównał pieczęć z własnym medalionem: kruk ma podobne ułożenie skrzydeł i wygiętą głowę, ale symbole nie są identyczne; na medalionie nie widać dodatkowego znaku. Związek między medalionem a pieczęcią pozostaje niepotwierdzony.
+
+Terbek i Harlan zawrócili do strażnicy, by sprawdzić, czy goblin odzyskał przytomność. Goblin był już przytomny, związany i zdenerwowany. W trakcie przesłuchania powiedział:
+- Dwa dni wcześniej spotkał się przy starym młynie z człowiekiem w ciemnym płaszczu, rękawiczkach i kapturze; człowiek zapłacił mu kilka srebrników.
+- Polecono mu obserwować trakt, czekać na posłańca z torbą i zabrać torbę, ale nie zabijać posłańca, jeśli nie będzie stawiał oporu.
+- Miał schować torbę w strażnicy i czekać na człowieka, który przyjdzie po dalsze instrukcje. Nie miał otwierać pakunku ani samodzielnie przekazywać go dalej.
+- Zleceniodawca powiedział, że jeśli ktoś zapyta o kruka, odpowiedzią ma być „kruk odleciał”.
+- Goblin pytał Edrica o ten znak/hasło. Edric nie znał odpowiedzi, więc goblin go przetrzymywał.
+- Goblin twierdzi, że nie zna innych ludzi z grupy, ale zleceniodawca powiedział, że nie jest jedynym, który pilnuje drogi. Goblin nie wie, ilu jest pozostałych.
+- Goblin twierdzi, że widział symbol kruka z rozłożonymi skrzydłami na pierścieniu zleceniodawcy; pod nim był znak przypominający zakrzywiony pazur.
+- Goblin twierdzi, że zleceniodawca kazał mu natychmiast dać znać, jeśli ktoś pokaże medalion z krukiem.
+
+To są zeznania goblina, nie niezależnie potwierdzone fakty. Nie ustalono, czy zleceniodawca goblina i człowiek, który przekazał pakunek Edricowi, to ta sama osoba. Nie wiadomo, gdzie dokładnie znajduje się stary młyn ani czy przy trakcie działają inni wspólnicy.
+
+### Aktualny stan i punkt wznowienia
+
+- **Miejsce:** przy starej strażnicy, po przesłuchaniu goblina.
+- **Obecni:** Terbek, Harlan, Edric oraz goblin (przytomny i związany).
+- **Przesyłka:** przy koniach; pakunek nadal zamknięty, pieczęć nienaruszona.
+- **Nagroda:** Harlan wypłacił Terbekowi 7 srebrników (5 za odnalezienie Edrica i 2 za odzyskanie przesyłki). Stan srebra powinien wynosić 17, jeśli początkowe 10 srebrników nie zostało wydane; koszt piwa nie został odnotowany.
+- **WT Terbeka:** nadal tymczasowe 10/15, wymaga weryfikacji wcześniejszych błędnie rozliczonych obrażeń. Nie dopisano nieznanych obrażeń Harlana.
+- **Nierozstrzygnięte:** tożsamość zleceniodawcy, odbiorcy i ewentualny związek obu ludzi; znaczenie znaku Kruka; związek symbolu z medalionem; zawartość pakunku; liczba pozostałych osób pilnujących traktu.
+- **Następna decyzja:** Terbek, Harlan i Edric są przy strażnicy. Wcześniej ruszyli w stronę rozwidlenia, ale zawrócili, by przesłuchać goblina. Terbek może kontynuować rozmowę, zdecydować o losie goblina albo ruszyć ponownie w stronę rozwidlenia. Nie podejmuj decyzji za Terbeka.
