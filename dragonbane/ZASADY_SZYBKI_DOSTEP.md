@@ -1,6 +1,8 @@
 # Dragonbane — zasady szybkiego dostępu dla MG
 
-Źródło nadrzędne: [oryginalny podręcznik Dragonbane — PDF](DB_Box_Zasady_2026-03_WEB.pdf), polskie wydanie Black Monk, **Zasady**, wydruk drugi, marzec 2026.\n\nGłówne opracowanie systemu: [OMOWIENIE_PODRECZNIKA_ZASADY.md](OMOWIENIE_PODRECZNIKA_ZASADY.md). Ten plik jest skrótem operacyjnym; przy wątpliwościach sprawdź PDF. Numery stron poniżej odnoszą się do numeracji drukowanej podręcznika, nie numeru strony pliku PDF.
+Źródło nadrzędne: [oryginalny podręcznik Dragonbane — PDF](DB_Box_Zasady_2026-03_WEB.pdf), polskie wydanie Black Monk, **Zasady**, wydruk drugi, marzec 2026.  
+
+Główne opracowanie systemu: [OMOWIENIE_PODRECZNIKA_ZASADY.md](OMOWIENIE_PODRECZNIKA_ZASADY.md). Ten plik jest skrótem operacyjnym; przy wątpliwościach sprawdź PDF. Numery stron poniżej odnoszą się do numeracji drukowanej podręcznika, nie numeru strony pliku PDF.
 
 ## 1. Podstawowa zasada testów
 
