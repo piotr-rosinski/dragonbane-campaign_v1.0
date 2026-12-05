@@ -112,3 +112,37 @@ Terbek wyjaśnił Harlanowi sytuację i zaproponował wspólny atak. Uzgodnili, 
 **Punkt wznowienia:** walka trwa. Terbek wykonał już atak w bieżącej rundzie. Goblin jest ranny, ma krótki miecz i stoi naprzeciw obu bohaterów. Harlan jest przy goblinie po swoim ataku. Następny ruch należy do goblina zgodnie z kolejnością rundy, chyba że rozstrzygnięcie zasad inicjatywy wykaże inaczej. Nie zakładaj, że goblin padł ani że walka się skończyła.
 
 **Uwaga MG:** wcześniej błędnie podano k10 jako kość obrażeń noża bez sprawdzenia konkretnej broni na karcie/postaci i w podręczniku. Przy wznowieniu należy najpierw sprawdzić właściwą kość obrażeń noża Terbeka i prawidłowy modyfikator. Zachowaj rzut 1 jako już wykonany rzut, ale nie rozstrzygaj obrażeń do czasu weryfikacji. Niech gracz nadal podejmuje decyzje za Terbeka; podpowiedzi mają być krótkie, neutralne i nieobowiązkowe.
+
+
+---
+
+## Dalszy ciąg sesji — uwolnienie Edrica i punkt wznowienia (2026-12-05)
+
+Ten wpis jest najnowszym zapisem rozegranych wydarzeń i zastępuje wcześniejszy punkt wznowienia dotyczący walki z goblinem.
+
+Po niepewnym rozstrzygnięciu walki Terbek wycofał się, a Harlan dokończył starcie. W narracji MG goblin padł nieprzytomny; nie zapisano rzutu Harlana ani obrażeń. Terbek i Harlan podeszli do niego, związali mu ręce paskiem. Goblin żyje, jest nieprzytomny i oddycha płytko.
+
+Terbek nasłuchiwał, czy w strażnicy ktoś jeszcze jest (Czujność 12, rzut 13 — porażka). Nie wyklucza to obecności innych osób. Harlan zajrzał przez okienko i dostrzegł nieruchomego człowieka siedzącego przy ścianie. Terbek i Harlan podeszli do przeciwległych drzwi i ostrożnie weszli do środka. Znaleźli związanego człowieka z rozciętą wargą. Rozpoznał Harlana i okazał się posłańcem Edriciem. Terbek rozejrzał się po pomieszczeniu; nie dostrzegł nikogo więcej ani ukrytego przejścia. Widział stare meble, stół, krzesło i puste skrzynie.
+
+Terbek zapytał Edrica, ilu było goblinów. Edric odpowiedział, że widział tylko jednego, który napadł go przy brodzie, zabrał torbę i przyprowadził do strażnicy. Nie wie, czy ktoś jeszcze kręci się w pobliżu. Harlan przeciął więzy Edrica.
+
+Odzyskana torba i zapieczętowany pakunek są przy koniach. W torbie znajduje się pakunek owinięty ciemnym materiałem i przewiązany sznurkiem; pieczęć jest nienaruszona i nikt go nie otwierał. Są tam także notes, pusta manierka i kawałek suszonego mięsa. Terbek wcześniej przeczytał notes: Dębowa Wola — „przekazano”; Stary Bród — „czekać na znak”; Kamienny Most — „nie jechać głównym traktem”; Białe Wzgórza — „następny świt”. Na końcu widnieje symbol przypominający kruka z rozłożonymi skrzydłami.
+
+Kartka z sakiewki, którą Terbek znalazł w gospodzie, zawierała fragment: „…przy brodzie. Nie wolno mu oddać przesyłki. Jeśli zapyta o znak, powiedz, że kruk odleciał.” Dopisek: „…przed następnym świtem.” Terbek przypomniał sobie teraz tę treść i zestawił ją z wpisem „czekać na znak” w notesie.
+
+Edric powiedział, że ma dostarczyć przesyłkę przed następnym świtem. Miał przekazać ją człowiekowi przy rozwidleniu traktu, rozpoznawanemu po umówionym znaku. Nie zna zawartości pakunku ani nie wyjaśnił, co jest w środku; poprosił, by go nie otwierać, bo nie wiadomo, w co można się wmieszać. Dodał, że od dostarczenia przesyłki zależy czyjeś życie. Są to słowa Edrica, nie potwierdzona wiedza o zawartości pakunku.
+
+### Stan mechaniczny — wymaga korekty
+
+- Karta Terbeka: WT maks. 15, SW maks. 11.
+- Wcześniejszy MG ogłosił po ataku goblina WT 10/15, ale nie zweryfikował pancerza ani poprawnie nie rozliczył obrażeń. Traktować WT 10 jako wartość tymczasową, do sprawdzenia przed dalszym użyciem.
+- Wcześniejszy rzut Terbeka k10 = 1 na obrażenia noża wykonano na błędne polecenie MG; nie rozliczać go bez sprawdzenia właściwej kości i modyfikatora.
+- Test ataku drągiem: MG błędnie zarządził test SIŁ 6; wynik 17 nie jest prawidłowym testem ataku i nie należy go używać jako rozstrzygnięcia mechanicznego.
+- Goblin jest nieprzytomny, związany i żyje. Dokładne WT po walce nieustalone.
+- Nie zapisano żadnych liczbowych obrażeń Harlana.
+
+### Aktualny punkt wznowienia
+
+Terbek i Harlan są wewnątrz opuszczonej strażnicy. Edric został uwolniony, jest osłabiony i ma rozciętą wargę. Goblin pozostaje na zewnątrz, nieprzytomny i związany. Torba z nienaruszonym pakunkiem leży przy koniach. Edric właśnie zapytał, czy pieczęć jest cała i czy pakunek był otwierany; Terbek już wcześniej potwierdził, że pieczęć jest cała. Ostatnie pytanie Terbeka brzmiało: „co tam do cholery jest w środku?”, na co Edric odpowiedział, że sam nie wie, miał nie otwierać pakunku i musi go dostarczyć przed następnym świtem. Terbek przypomniał sobie treść kartki „czekaj na znak / kruk odleciał”.
+
+**Następna scena:** Edric i Harlan czekają na reakcję Terbeka po tym, jak przypomniał sobie wiadomość o znaku. Nie rozstrzygaj, co Terbek mówi lub robi.
