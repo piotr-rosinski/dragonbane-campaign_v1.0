@@ -27,7 +27,7 @@ Wyniki początkowe z rzutów 4k6 (odrzucono najniższą kość), przed modyfikac
 
 | Statystyka | Wartość |
 |---|---:|
-| Wytrzymałość (WT) | **10/15** (aktualna / maksymalna) |
+| Wytrzymałość (WT) | **15/15** (aktualna / maksymalna) |
 | Siła Woli (SW) | **11** |
 | Szybkość | **12 m/rundę** |
 | Modyfikator obrażeń SIŁ | **+k4** |
@@ -37,10 +37,10 @@ Wyniki początkowe z rzutów 4k6 (odrzucono najniższą kość), przed modyfikac
 
 ## Aktualny stan w kampanii (sesja 001)
 
-- **WT:** 10/15. Przyjęto, że wcześniejszy cios goblina zadał 5 obrażeń.
+- **WT:** **15/15**. Terbek zaatakował, zanim goblin zdążył zadać mu cios; nie otrzymał obrażeń.
 - **Pancerz:** 0; karta wyposażenia nie wykazuje noszonej zbroi.
 - **Uwaga do obrażeń:** nóż zadaje k8; przy ataku nożem Terbeka stosuje się modyfikator SIŁ +k4. Test ataku nadal wykonuje się umiejętnością Noże 14 (ZRC).
-- **Rozliczenie walki:** MG podał goblinowi 5 obrażeń po ataku krótkim mieczem. Brak zapisanego testu trafienia goblina, więc 10/15 WT jest przyjętym stanem kampanii na podstawie wcześniejszej narracji, a nie w pełni odtworzonym rozliczeniem rzutu.
+- **Rozliczenie walki:** wcześniejszy zapis o 5 obrażeniach otrzymanych od goblina został anulowany. Goblin nie zadał Terbekowi obrażeń.
 
 ## Umiejętności i specjalności
 
@@ -207,7 +207,7 @@ W późniejszym uzupełnieniu gracz podał prawidłowe rzuty obrażeń dla udane
 - Pancerz goblina: **1**
 - Obrażenia końcowe: **10**
 
-Goblin miał 9 WT, zatem atak Terbeka sprowadził jego WT do **0**. Goblin przeżył zgodnie z rozegraną narracją; został później nieprzytomny i związany. Pierwotny błędny rzut k10 = 1 nie jest używany. Aktualna WT Terbeka pozostaje **10/15**.
+Goblin miał 9 WT, zatem atak Terbeka sprowadził jego WT do **0**. Goblin przeżył zgodnie z rozegraną narracją; został później nieprzytomny i związany. Pierwotny błędny rzut k10 = 1 nie jest używany. Aktualna WT Terbeka wynosi **15/15**.
 
 
 ## Korekta stanu WT po walce przy brodzie (2026-12-05)
