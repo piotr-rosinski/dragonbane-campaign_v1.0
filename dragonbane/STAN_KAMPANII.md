@@ -74,3 +74,34 @@ Terbek obszedł strażnicę, znalazł tylne drzwi i nie zdołał ich cicho otwor
 Walka już trwa. W uproszczonej inicjatywie k10 Terbek wyrzucił 2. Terbek odskoczył w stronę Harlana. Harlan zaatakował goblina od tyłu i w narracji MG trafił, ale nie zapisano rzutu ani liczbowych obrażeń. Terbek trafił goblina nożem (Noże 14, rzut 4). Na polecenie MG rzucił k10 na obrażenia i uzyskał 1; kość obrażeń i modyfikator wymagają weryfikacji, więc nie dopisujemy jeszcze końcowej wartości obrażeń. Goblin jest ranny, nadal stoi i ma krótki miecz.
 
 **Dokładny punkt wznowienia:** po udanym ataku Terbeka. Goblin jest ranny i stoi między Terbekiem a Harlanem; Harlan znajduje się przy nim po ataku od tyłu. Terbek wykonał już swoją akcję w tej rundzie. Kontynuuj walkę, nie zakładając, że goblin został pokonany. Zachowaj kontrolę nad Terbekiem po stronie gracza.
+
+
+---
+
+## Aktualny stan kampanii — po uwolnieniu Edrica (2026-12-05)
+
+**Ten wpis zastępuje wszystkie wcześniejsze punkty wznowienia, które umieszczały Terbeka w gospodzie, przy obserwacji strażnicy lub w trakcie walki.**
+
+- **Miejsce:** wnętrze opuszczonej strażnicy przy starym brodzie.
+- **Bohaterowie obecni:** Terbek i Harlan. Eliah i Boreched nie uczestniczą w tej sesji.
+- **Edric:** odnaleziony i uwolniony; ma rozciętą wargę, jest osłabiony. Twierdzi, że napadł go jeden goblin, który zabrał torbę i przyprowadził go do strażnicy.
+- **Goblin:** żyje, nieprzytomny, związany paskiem; znajduje się na zewnątrz.
+- **Przesyłka:** torba przy koniach; pakunek owinięty ciemnym materiałem, przewiązany sznurkiem, pieczęć nienaruszona. Nie otwierano go.
+- **Notes posłańca:** Dębowa Wola — „przekazano”; Stary Bród — „czekać na znak”; Kamienny Most — „nie jechać głównym traktem”; Białe Wzgórza — „następny świt”; na końcu symbol przypominający kruka z rozłożonymi skrzydłami.
+- **Kartka z sakiewki:** „…przy brodzie. Nie wolno mu oddać przesyłki. Jeśli zapyta o znak, powiedz, że kruk odleciał.” Dopisek: „…przed następnym świtem.”
+- **Informacje od Edrica:** ma dostarczyć przesyłkę przed następnym świtem człowiekowi przy rozwidleniu, rozpoznawanemu po umówionym znaku. Nie zna zawartości pakunku. Powiedział, że od dostarczenia zależy czyjeś życie; to jego twierdzenie, nie potwierdzony fakt.
+- **Nagroda:** Harlan obiecał 5 srebrników za odnalezienie Edrica i 2 dodatkowe za odzyskanie przesyłki. Nie odnotowano jeszcze wypłaty.
+- **Wątek woźnicy:** Harlan kojarzył go jako Brena; intencje pozostają nieznane.
+
+### Stan Terbeka — uwaga mechaniczna
+
+Karta określa WT maks. 15 i SW maks. 11. MG wcześniej ogłosił WT 10/15 po ataku goblina, ale pancerz i obrażenia nie zostały prawidłowo zweryfikowane. **WT 10 jest tymczasowe i wymaga sprawdzenia** przed dalszym rozliczaniem obrażeń. Rzut k10 = 1 na obrażenia noża oraz błędnie zarządzony test SIŁ 6 przy ataku drągiem nie są poprawnie rozliczonymi wartościami. Nie dopisano obrażeń Harlana.
+
+### Aktywne wątki
+
+1. Dostarczenie przesyłki przed następnym świtem i ustalenie, kim jest odbiorca przy rozwidleniu.
+2. Znaczenie znaku i hasła „kruk odleciał” — powiązanie z notatką w notesie i kartką z sakiewki pozostaje tajemnicą.
+3. Znaczenie symbolu kruka i ewentualny związek z rodzinnym medalionem Terbeka — na razie tylko skojarzenie bohatera, bez potwierdzenia.
+4. Woźnica Bren i jego zainteresowanie Terbekiem — nierozstrzygnięte.
+
+**Punkt wznowienia:** Edric pyta, czy pakunek został otwarty i czy pieczęć jest cała. Terbek już potwierdził, że pieczęć jest cała; przypomniał sobie właśnie treść kartki z hasłem „kruk odleciał”. Harlan i Edric czekają na jego reakcję.
