@@ -208,3 +208,15 @@ W późniejszym uzupełnieniu gracz podał prawidłowe rzuty obrażeń dla udane
 - Obrażenia końcowe: **10**
 
 Goblin miał 9 WT, zatem atak Terbeka sprowadził jego WT do **0**. Goblin przeżył zgodnie z rozegraną narracją; został później nieprzytomny i związany. Pierwotny błędny rzut k10 = 1 nie jest używany. Aktualna WT Terbeka pozostaje **10/15**.
+
+
+## Korekta stanu WT po walce przy brodzie (2026-12-05)
+
+Po ponownym ustaleniu kolejności wydarzeń: Terbek zaatakował goblina, zanim goblin zdążył wykonać skuteczny atak przeciwko niemu. Goblin został następnie obezwładniony i nie zadał Terbekowi obrażeń. Wcześniejsze odjęcie 5 WT Terbekowi było błędne i zostaje anulowane.
+
+- **WT Terbeka: 15/15** (maks. 15).
+- **Pancerz Terbeka: 0** (brak założonej zbroi).
+- Prawidłowe obrażenia zadane goblinowi przez Terbeka: k8 = 8, modyfikator SIŁ k4 = 3, razem 11; po odjęciu pancerza goblina 1 — 10 obrażeń.
+- Goblin miał 9 WT; po tym ataku jego WT spadła do 0. Zgodnie z rozegraną narracją przeżył, został obezwładniony i związany.
+
+Wcześniejszy zapis o WT Terbeka 10/15 oraz o otrzymaniu 5 obrażeń od goblina jest nieaktualny i nie należy go stosować.
