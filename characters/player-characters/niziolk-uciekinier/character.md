@@ -27,12 +27,20 @@ Wyniki początkowe z rzutów 4k6 (odrzucono najniższą kość), przed modyfikac
 
 | Statystyka | Wartość |
 |---|---:|
-| Wytrzymałość (WT) | **15** |
+| Wytrzymałość (WT) | **10/15** (aktualna / maksymalna) |
 | Siła Woli (SW) | **11** |
 | Szybkość | **12 m/rundę** |
 | Modyfikator obrażeń SIŁ | **+k4** |
 | Modyfikator obrażeń ZRC | **+k4** |
 | Obciążenie | **7 przedmiotów** |
+| Pancerz | **0** (brak założonej zbroi) |
+
+## Aktualny stan w kampanii (sesja 001)
+
+- **WT:** 10/15. Przyjęto, że wcześniejszy cios goblina zadał 5 obrażeń.
+- **Pancerz:** 0; karta wyposażenia nie wykazuje noszonej zbroi.
+- **Uwaga do obrażeń:** nóż zadaje k8; przy ataku nożem Terbeka stosuje się modyfikator SIŁ +k4. Test ataku nadal wykonuje się umiejętnością Noże 14 (ZRC).
+- **Rozliczenie walki:** MG podał goblinowi 5 obrażeń po ataku krótkim mieczem. Brak zapisanego testu trafienia goblina, więc 10/15 WT jest przyjętym stanem kampanii na podstawie wcześniejszej narracji, a nie w pełni odtworzonym rozliczeniem rzutu.
 
 ## Umiejętności i specjalności
 
@@ -182,3 +190,9 @@ Do uzupełnienia.
 | 2026-12-05 | Ustalono, że Terbek był bardzo mały, gdy został porzucony. Z wczesnego dzieciństwa zachował tylko jedno wspomnienie: kruka. Nie wiadomo jeszcze, czy był to ptak, symbol, czy element jakiegoś zdarzenia. |
 | 2026-12-05 | Doprecyzowano relację Terbeka z opiekunem: traktował go jak pracodawcę, był posłuszny, ale nigdy mu nie ufał. Planował ucieczkę, lecz nie miał pieniędzy ani bezpiecznego miejsca, do którego mógłby odejść. Po aresztowaniu opiekuna odczuwał jednocześnie ulgę, strach przed samodzielnością i ekscytację perspektywą nowego życia. |
 | 2026-12-05 | Zamknięto etap tworzenia przeszłości Terbeka i ustalono początek kampanii: około rok po aresztowaniu opiekuna. Terbek żyje już samodzielnie, ma własne kontakty w półświatku i potrafi się utrzymać. Zmieniono status karty na „Postać ukończona – gotowa do gry”. |
+
+## Aktualizacja stanu kampanii — 2026-12-05
+
+| Data / sesja | Zmiana |
+|---|---|
+| 2026-12-05 | Zweryfikowano stan po walce przy brodzie: przyjęto 5 utraconych WT i aktualną wartość **10/15 WT**. Pancerz Terbeka wynosi **0** (brak założonej zbroi). Doprecyzowano zasady ataku nożem: kość obrażeń **k8**, modyfikator **SIŁ +k4**; test ataku wykonuje się umiejętnością Noże 14. |
