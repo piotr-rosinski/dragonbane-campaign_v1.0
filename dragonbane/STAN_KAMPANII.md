@@ -95,7 +95,7 @@ Walka już trwa. W uproszczonej inicjatywie k10 Terbek wyrzucił 2. Terbek odsko
 
 ### Stan Terbeka — uwaga mechaniczna
 
-Karta określa WT maks. 15 i SW maks. 11. MG wcześniej ogłosił WT 10/15 po ataku goblina, ale pancerz i obrażenia nie zostały prawidłowo zweryfikowane. **WT 10 jest tymczasowe i wymaga sprawdzenia** przed dalszym rozliczaniem obrażeń. Rzut k10 = 1 na obrażenia noża oraz błędnie zarządzony test SIŁ 6 przy ataku drągiem nie są poprawnie rozliczonymi wartościami. Nie dopisano obrażeń Harlana.
+Karta określa WT maks. 15 i SW maks. 11. MG wcześniej ogłosił WT 10/15 po ataku goblina, ale pancerz i obrażenia nie zostały prawidłowo zweryfikowane. **WT 15/15** — późniejsza korekta kolejności walki potwierdziła, że goblin nie zdążył zadać Terbekowi ciosu. Rzut k10 = 1 na obrażenia noża oraz błędnie zarządzony test SIŁ 6 przy ataku drągiem nie są poprawnie rozliczonymi wartościami. Nie dopisano obrażeń Harlana.
 
 ### Aktywne wątki
 
@@ -113,7 +113,7 @@ Karta określa WT maks. 15 i SW maks. 11. MG wcześniej ogłosił WT 10/15 po at
 **Ten wpis zastępuje wcześniejsze punkty wznowienia umieszczające Terbeka przy brodzie przed odzyskaniem Edrica.**
 
 - **Miejsce:** przy starej strażnicy; Terbek, Harlan i Edric wrócili tam, by przesłuchać goblina.
-- **Terbek:** otrzymał od Harlana 7 srebrników (5 za odnalezienie Edrica, 2 za odzyskanie przesyłki). Stan srebra: 17, jeśli nie wydano początkowych 10; koszt piwa nie został odnotowany. WT 10/15 nadal jest tymczasowe i wymaga sprawdzenia.
+- **Terbek:** otrzymał od Harlana 7 srebrników (5 za odnalezienie Edrica, 2 za odzyskanie przesyłki). Stan srebra: 17, jeśli nie wydano początkowych 10; koszt piwa nie został odnotowany. WT Terbeka wynosi obecnie 15/15; wcześniejszy zapis 10/15 został anulowany.
 - **Edric:** odnaleziony i uwolniony. Człowiek, który przekazał mu pakunek, miał ciemny płaszcz i rękawiczki, był szczupły, mówił spokojnym, stanowczym głosem. Edric nie zna odbiorcy i nie potrafi potwierdzić, czy nadawca był tym samym człowiekiem, który wynajął goblina.
 - **Goblin:** przytomny i związany. W zeznaniach twierdzi, że dwa dni wcześniej przy starym młynie spotkał człowieka w ciemnym płaszczu, rękawiczkach i kapturze, który zapłacił mu kilka srebrników. Miał obserwować trakt, zabrać torbę od posłańca, schować ją w strażnicy i czekać na dalsze instrukcje. Nie miał otwierać pakunku ani zabijać posłańca, jeśli ten nie stawiał oporu. Twierdzi, że zleceniodawca nosił pierścień z krukiem o rozłożonych skrzydłach i znakiem przypominającym zakrzywiony pazur. Według goblina zleceniodawca kazał mu zgłosić, jeśli zobaczy medalion z krukiem. Goblin mówi też, że nie był jedynym pilnującym drogi, ale nie zna liczby pozostałych.
 - **Pakunek:** przy koniach, nieotwarty, pieczęć nienaruszona. Terbek zauważył, że jest wielkości grubego bochenka chleba, dość ciężki, z czymś delikatnie przesuwającym się w środku. Pieczęć przedstawia kruka i dodatkowy znak przypominający półksiężyc/zakrzywiony pazur.
