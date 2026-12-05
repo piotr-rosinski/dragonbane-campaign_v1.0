@@ -139,3 +139,31 @@ Po doprecyzowaniu kolejności walki ustalono, że Terbek zaatakował goblina, za
 - Atak nożem Terbeka: k8 = 8, modyfikator SIŁ k4 = 3; po redukcji pancerzem goblina 1 zadał 10 obrażeń. Goblin miał 9 WT i spadł do 0 WT; przeżył zgodnie z narracją i został związany.
 
 Niniejsza korekta zastępuje wcześniejsze wzmianki o WT Terbeka 10/15 i rzekomych 5 obrażeniach otrzymanych od goblina.
+
+
+---
+
+## Aktualny punkt wznowienia — przesłuchanie w starej strażnicy (2026-12-05)
+
+Ten wpis jest najnowszy i zastępuje wcześniejsze punkty wznowienia.
+
+- **Miejsce:** stara strażnica.
+- **Obecni:** Terbek, Harlan, Edric, Aldren, goblin i schwytany obserwator.
+- **Medalion:** Terbek ukrył go pod koszulą; więźniowie go nie widzieli.
+- **Pakunek:** nadal zamknięty, pieczęć nienaruszona; przy Edricu.
+- **Więźniowie:** goblin i obserwator pozostają pod nadzorem Harlana.
+- **Aldren:** twierdzi, że służy Strażnikom Kruka, a goblin i obserwator pracują dla Czarnego Kruka. To niezweryfikowane zeznanie.
+- **Goblin:** twierdzi, że dostał zapłatę od człowieka z pierścieniem kruka i zakrzywionym znakiem; nie zna organizacji.
+- **Obserwator:** twierdzi, że widział Aldrena przy rozwidleniu i być może przy starym młynie; nie zna organizacji. Aldren zaprzecza, że zna obu więźniów.
+- **Sprzeczność:** zeznania nie potwierdzają, czy Aldren i więźniowie współpracują, ani dla kogo naprawdę pracują.
+- **Wyposażenie Terbeka:** zabrał sztylet i sakiewkę obserwatora; zawartości sakiewki nie policzono.
+- **Stan mechaniczny:** WT Terbeka 15/15, pancerz 0. Nagroda 7 srebrników otrzymana; łączny stan 17 jest warunkowy z uwagi na nieodnotowane wydatki.
+
+### Rozdzielenie faktów i twierdzeń
+- **FAKT:** medalion Terbeka jest ukryty; nie został pokazany więźniom.
+- **FAKT:** pakunek pozostaje nieotwarty.
+- **ZEZNANIE Aldrena:** istnieją Strażnicy Kruka i Czarny Kruk, działające po przeciwnych stronach.
+- **ZEZNANIA goblina i obserwatora:** nie znają nazw organizacji.
+- **DO USTALENIA:** tożsamość zleceniodawcy i odbiorcy, prawdziwość nazw organizacji, zawartość pakunku oraz związek symbolu z medalionem.
+
+**Następny krok:** Terbek może zdecydować o otwarciu pakunku lub dalszym postępowaniu z więźniami. Nie rozstrzygaj za gracza.
