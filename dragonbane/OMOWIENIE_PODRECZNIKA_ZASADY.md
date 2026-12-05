@@ -2,7 +2,7 @@
 
 > **Cel dokumentu:** praktyczne, uporządkowane omówienie polskiego podręcznika podstawowego Dragonbane dla MG i graczy kampanii. To opracowanie własnymi słowami, nie transkrypcja podręcznika.
 >
- > **Źródło główne:** [oryginalny podręcznik Dragonbane — PDF](DB_Box_Zasady_2026-03_WEB.pdf), polskie wydanie Black Monk Games, wydruk drugi: marzec 2026. Numery stron odnoszą się do numeracji drukowanej w podręczniku.
+> **Źródło główne:** [oryginalny podręcznik Dragonbane — PDF](DB_Box_Zasady_2026-03_WEB.pdf), polskie wydanie Black Monk Games, wydruk drugi: marzec 2026. Numery stron odnoszą się do numeracji drukowanej w podręczniku.
 >
 > **Status:** materiał pomocniczy. W razie sporu, wyjątku lub niejasności rozstrzygający jest podręcznik źródłowy i decyzja MG jawnie zakomunikowana przy stole.
 
