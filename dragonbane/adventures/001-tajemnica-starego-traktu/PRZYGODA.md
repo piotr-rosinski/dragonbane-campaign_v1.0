@@ -203,3 +203,18 @@ Opis poniżej jest zapisem faktycznego przebiegu, nie planem scenariusza. Zastę
 Terbek spłoszył goblina przy próbie otwarcia tylnych drzwi, uciekł do Harlana i zaproponował wspólny atak. Harlan ukrył się za pniem, a Terbek pokazał się goblinowi, by skupić na sobie jego uwagę. W uproszczonym ustaleniu inicjatywy rzutem k10 Terbek uzyskał 2. Terbek odskoczył w stronę Harlana; Harlan zaatakował od tyłu i w narracji MG trafił, ale brak zapisanego rzutu/obrażeń. Terbek trafił goblina nożem (Noże 14, rzut 4). Rzut na obrażenia wykonany na polecenie MG: k10 = 1; kość i modyfikator wymagają sprawdzenia, zanim obrażenia zostaną ostatecznie rozliczone.
 
 Goblin jest ranny, nadal walczy i ma krótki miecz. Nie traktować go jak potwora; może walczyć, uciec, poddać się lub negocjować zależnie od sytuacji. Terbek wykonał już atak w bieżącej rundzie. Sesja jest w toku.
+
+
+---
+
+## Faktyczny dalszy przebieg — uwolnienie Edrica (2026-12-05)
+
+Poniższy zapis jest nowszy niż wcześniejszy punkt aktualny o obserwacji strażnicy i walce. To fakty z rozgrywki, nie założenia scenariusza.
+
+Po walce goblin został w narracji MG powalony przez Harlana. Terbek i Harlan związali mu ręce paskiem. Goblin żyje, jest nieprzytomny i oddycha płytko. Terbek nie zdołał nasłuchać, czy ktoś jeszcze jest w środku (Czujność 12, rzut 13 — porażka). Harlan zajrzał przez okienko i zobaczył nieruchomego człowieka. Obaj weszli ostrożnie do strażnicy i znaleźli związanego Edrica z rozciętą wargą. Terbek obejrzał pomieszczenie; nie dostrzegł nikogo więcej ani ukrytego przejścia. Edric powiedział, że widział tylko jednego goblina, który napadł go przy brodzie, zabrał torbę i przyprowadził go do strażnicy. Harlan przeciął więzy Edrica.
+
+Odzyskana torba i zapieczętowany pakunek są przy koniach. Pieczęć jest cała; pakunku nie otwierano. Edric ma dostarczyć przesyłkę przed następnym świtem człowiekowi przy rozwidleniu traktu, którego rozpozna po umówionym znaku. Nie zna zawartości pakunku. Powiedział, że od dostarczenia przesyłki zależy czyjeś życie, ale nie podał dalszych szczegółów.
+
+Terbek przypomniał sobie kartkę z sakiewki: „…przy brodzie. Nie wolno mu oddać przesyłki. Jeśli zapyta o znak, powiedz, że kruk odleciał.” Dopisek: „…przed następnym świtem.” W notesie posłańca przy Starym Brodzie jest wpis „czekać na znak”, a na końcu notesu symbol przypominający kruka z rozłożonymi skrzydłami. Znaczenie tych wskazówek pozostaje nierozstrzygnięte.
+
+**Aktualny punkt sceny:** Terbek, Harlan i uwolniony Edric są w strażnicy. Goblin pozostaje związany i nieprzytomny na zewnątrz. Pakunek jest przy koniach, pieczęć nienaruszona. Edric czeka na dalszą reakcję Terbeka po rozmowie o przesyłce i znaku.
