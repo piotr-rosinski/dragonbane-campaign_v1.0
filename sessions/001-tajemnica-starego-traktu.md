@@ -89,3 +89,26 @@ Terbek rozpoczął przygodę samotnie w gospodzie przy starym trakcie. Przyjął
 ## Punkt wznowienia
 
 Terbek siedzi w gospodzie. Ma przy sobie sakiewkę z 8 miedzianymi monetami i złożonym skrawkiem papieru, którego jeszcze nie przeczytał. Woźnica jest w pobliżu i zerka w jego stronę. Harlan czeka przy stajni z przygotowywanym koniem. Terbek może kontynuować własne działania; nie należy automatycznie zakładać, że już wyszedł z gospody.
+
+
+---
+
+## Dalszy ciąg sesji — walka przy brodzie (2026-12-05, dopisek aktualizujący)
+
+**Ten dopisek jest nowszy niż wcześniejszy, nieaktualny „Punkt wznowienia” powyżej.** Sesja trwa dalej; nie została zamknięta.
+
+Po nieudanej próbie cichego otwarcia tylnych drzwi strażnicy (Zwinne palce 14, rzut 15) Terbek spłoszył goblina. Uciekł do krzaków, ale test Skradania 14 zakończył się wynikiem 20 — porażką; goblin zauważył poruszające się zarośla i wyszedł z krótkim mieczem. Terbek wycofał się w gęsty las i dotarł do Harlana.
+
+Terbek wyjaśnił Harlanowi sytuację i zaproponował wspólny atak. Uzgodnili, że Terbek pokaże się goblinowi i skupi jego uwagę, a Harlan spróbuje zaatakować od tyłu. Harlan ukrył się za pniem. Goblin wyszedł spomiędzy drzew, szukając Terbeka. Terbek zdecydował się pokazać i rozpocząć walkę.
+
+**Walka — dotychczasowy przebieg:**
+- Inicjatywa została uproszczona rzutem k10; Terbek uzyskał wynik **2** i działał pierwszy.
+- Terbek odskoczył w stronę Harlana, próbując ustawić goblina tak, by Harlan miał czyste pole do ataku.
+- W narracji MG Harlan zaatakował goblina od tyłu i trafił go. Nie zapisano rzutu Harlana ani liczbowych obrażeń, więc nie dopisujemy ich zmyślonych wartości.
+- Terbek zaatakował goblina nożem. Test Noży 14: rzut k20 **4** — sukces.
+- MG poprosił o rzut k10 na obrażenia, a gracz uzyskał **1**. Ten wynik został odnotowany jako rzut wykonany na polecenie MG; rodzaj kości i sposób obliczenia obrażeń wymagają jeszcze poprawnego rozliczenia z zasadami/kartą broni. Nie należy po cichu zmieniać wyniku ani dopisywać nieustalonego modyfikatora.
+- Goblin jest ranny i nadal stoi. Stoi teraz między Terbekiem a Harlanem; jest zaskoczony i osłabiony.
+
+**Punkt wznowienia:** walka trwa. Terbek wykonał już atak w bieżącej rundzie. Goblin jest ranny, ma krótki miecz i stoi naprzeciw obu bohaterów. Harlan jest przy goblinie po swoim ataku. Następny ruch należy do goblina zgodnie z kolejnością rundy, chyba że rozstrzygnięcie zasad inicjatywy wykaże inaczej. Nie zakładaj, że goblin padł ani że walka się skończyła.
+
+**Uwaga MG:** wcześniej błędnie podano k10 jako kość obrażeń noża bez sprawdzenia konkretnej broni na karcie/postaci i w podręczniku. Przy wznowieniu należy najpierw sprawdzić właściwą kość obrażeń noża Terbeka i prawidłowy modyfikator. Zachowaj rzut 1 jako już wykonany rzut, ale nie rozstrzygaj obrażeń do czasu weryfikacji. Niech gracz nadal podejmuje decyzje za Terbeka; podpowiedzi mają być krótkie, neutralne i nieobowiązkowe.
