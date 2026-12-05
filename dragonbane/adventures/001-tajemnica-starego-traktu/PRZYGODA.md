@@ -1,6 +1,6 @@
 # Przygoda 001 — Tajemnica Starego Traktu
 
-> Status: przygotowana, nierozgrywana.  
+ > Status: rozpoczęta 2026-12-05; sesja 001 w toku.  
 > Typ: przygoda szkoleniowa / one-shot wprowadzający.  
 > Czas: około 35–40 minut.  
 > Bohaterowie: Terbek (niziołek, złodziej) i Eliah (elf, mag animista).  
@@ -186,4 +186,4 @@ Uzupełnij po sesji:
 - nowe fakty, plotki, hipotezy i tajemnice;
 - ewentualny haczyk na kolejną przygodę.
 
-**Status fabularny przed rozegraniem:** wszystkie wydarzenia opisane powyżej są planem MG, a nie faktami, które już zaszły w kampanii.
+**Status fabularny:** opis scen powyżej jest ramą MG. Faktycznie rozegrany przebieg i punkt wznowienia zapisano w [dzienniku sesji 001](../../../sessions/001-tajemnica-starego-traktu.md). Nie traktuj nierozegranych scen jako faktów kampanii.
