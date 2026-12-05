@@ -103,9 +103,13 @@ Później przygarnął go człowiek związany z półświatkiem. Nie była to op
 
 Opiekun nie chciał rozmawiać o prawdziwych rodzicach Terbeka ani wyjaśniać, skąd chłopiec pochodzi. Terbek nauczył się więc przetrwania, ale nie dostał odpowiedzi, których szukał.
 
+Terbek traktował opiekuna jak pracodawcę: był mu posłuszny, ale nigdy mu nie ufał i nie uważał go za ojca ani członka rodziny. Z czasem zaczął planować ucieczkę spod jego wpływu. Nie miał jednak pieniędzy ani bezpiecznego miejsca, do którego mógłby odejść, więc nie widział realnej możliwości samodzielnego przetrwania.
+
 ### Aresztowanie i zapieczętowany dokument
 
 W końcu opiekun został aresztowany. Przeżył, ale nie wiadomo, czy nadal przebywa w więzieniu, czy później odzyskał wolność. Może jeszcze kiedyś pojawić się na drodze Terbeka.
+
+Aresztowanie przyniosło Terbekowi sprzeczne uczucia. Poczuł ulgę, bo pojawiła się szansa na uwolnienie się spod wpływu opiekuna, ale jednocześnie bał się samotności i tego, czy poradzi sobie bez niego. Towarzyszyła mu też ekscytacja na myśl o możliwości rozpoczęcia nowego życia.
 
 W zamieszaniu po aresztowaniu Terbek wykorzystał okazję i ukradł zapieczętowany dokument, który opiekun wyraźnie pilnie strzegł. Terbek zdecydował się go otworzyć. Znalazł w nim informacje, dzięki którym dowiedział się o istnieniu rodzinnego przedmiotu, a także uzyskał trop prowadzący do niego. Symbol na pieczęci dokumentu przypominał znak związany z tym przedmiotem.
 
@@ -172,3 +176,4 @@ Do uzupełnienia.
 | 2026-12-05 | Dodano wydarzenie po aresztowaniu opiekuna: Terbek ukradł i otworzył zapieczętowany dokument. Informacje z dokumentu naprowadziły go na rodzinny przedmiot, który później ukradł świadomie, aby poznać prawdę o swoim pochodzeniu. Symbol na pieczęci przypominał znak związany z przedmiotem. |
 | 2026-12-05 | Doprecyzowano, że talizman i rodzinny przedmiot to jeden i ten sam obiekt: stary, otwierany medalion z symbolem kruka. Terbek przypadkiem natrafił na niego podczas innej kradzieży w skarbcu tajemniczej organizacji, rozpoznał symbol i zabrał medalion. Wnętrze jest puste, ale nosi ślady po czymś, co kiedyś się w nim znajdowało. Terbek nie wie, czy organizacja odkryła kradzież; odtąd ma wrażenie, że ktoś go obserwuje. |
 | 2026-12-05 | Ustalono, że Terbek był bardzo mały, gdy został porzucony. Z wczesnego dzieciństwa zachował tylko jedno wspomnienie: kruka. Nie wiadomo jeszcze, czy był to ptak, symbol, czy element jakiegoś zdarzenia. |
+| 2026-12-05 | Doprecyzowano relację Terbeka z opiekunem: traktował go jak pracodawcę, był posłuszny, ale nigdy mu nie ufał. Planował ucieczkę, lecz nie miał pieniędzy ani bezpiecznego miejsca, do którego mógłby odejść. Po aresztowaniu opiekuna odczuwał jednocześnie ulgę, strach przed samodzielnością i ekscytację perspektywą nowego życia. |
