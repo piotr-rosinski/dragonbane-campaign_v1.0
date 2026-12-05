@@ -95,7 +95,7 @@ Nie dotyczy na obecnym etapie tworzenia Złodzieja; do uzupełnienia, jeśli zas
 
 ### Dziecko bez przeszłości
 
-Terbek został porzucony jako małe dziecko. Nie zna swoich prawdziwych rodziców ani powodów, dla których go zostawiono. Nie otrzymał odpowiedzi na pytania o rodzinę i pochodzenie. Ta luka w jego przeszłości z czasem stała się jednym z najważniejszych pytań jego życia.
+Terbek został porzucony jako małe dziecko. Był wtedy tak młody, że nie zachował prawie żadnych wspomnień z tego okresu. Jedynym obrazem, który pamięta, jest kruk. Nie wie, czy był to prawdziwy ptak, znak, czy fragment jakiegoś zdarzenia. Nie zna swoich prawdziwych rodziców ani powodów, dla których go zostawiono. Ta luka w jego przeszłości z czasem stała się jednym z najważniejszych pytań jego życia.
 
 ### Opiekun z półświatka
 
@@ -132,6 +132,7 @@ Jego najważniejszym celem jest odkrycie prawdy: kim byli jego rodzice, dlaczego
 ### Tajemnice pozostawione do odkrycia
 
 - Kim byli prawdziwi rodzice Terbeka i dlaczego go porzucili?
+- Co oznacza jedyne wspomnienie z wczesnego dzieciństwa – kruk?
 - Co oznacza kruk – rodzinny symbol widniejący na medalionie i podobny znak na pieczęci dokumentu?
 - Co wcześniej znajdowało się wewnątrz medalionu i kto to wyjął?
 - Dlaczego tajemnicza organizacja przechowywała rodzinny medalion i czy odkryła jego kradzież?
@@ -170,3 +171,4 @@ Do uzupełnienia.
 | 2026-12-05 | Zmieniono główną motywację Terbeka: chce odkryć prawdę o skradzionym rodzinnym przedmiocie i własnym pochodzeniu. Ustalono, że został porzucony jako małe dziecko, a następnie przygarnięty i wykorzystywany przez człowieka z półświatka, który nauczył go złodziejskiego fachu. Opiekun został aresztowany, ale przeżył i może powrócić w przyszłości. |
 | 2026-12-05 | Dodano wydarzenie po aresztowaniu opiekuna: Terbek ukradł i otworzył zapieczętowany dokument. Informacje z dokumentu naprowadziły go na rodzinny przedmiot, który później ukradł świadomie, aby poznać prawdę o swoim pochodzeniu. Symbol na pieczęci przypominał znak związany z przedmiotem. |
 | 2026-12-05 | Doprecyzowano, że talizman i rodzinny przedmiot to jeden i ten sam obiekt: stary, otwierany medalion z symbolem kruka. Terbek przypadkiem natrafił na niego podczas innej kradzieży w skarbcu tajemniczej organizacji, rozpoznał symbol i zabrał medalion. Wnętrze jest puste, ale nosi ślady po czymś, co kiedyś się w nim znajdowało. Terbek nie wie, czy organizacja odkryła kradzież; odtąd ma wrażenie, że ktoś go obserwuje. |
+| 2026-12-05 | Ustalono, że Terbek był bardzo mały, gdy został porzucony. Z wczesnego dzieciństwa zachował tylko jedno wspomnienie: kruka. Nie wiadomo jeszcze, czy był to ptak, symbol, czy element jakiegoś zdarzenia. |
