@@ -5,16 +5,18 @@
 ## Jak korzystać z archiwum
 
 1. **Zacznij tutaj** przed prowadzeniem sesji.
-2. Przeczytaj `ZASADY_SZYBKI_DOSTEP.md` — skrót mechaniki.
-3. Sprawdź `DRUZYNA.md` — skrót postaci graczy; pełne karty są w `../characters/player-characters/`.
-4. Sprawdź `NPC_INDEX.md` — szybki spis postaci niezależnych; pełne profile zapisujemy osobno.
-5. Sprawdź `STAN_KAMPANII.md` — aktualny stan, fakty, aktywne wątki i punkt wznowienia.
-6. Po sesji uzupełnij `STAN_KAMPANII.md`, dodaj zapis w `../sessions/` i zaktualizuj właściwe karty.
+2. Korzystaj z [OMOWIENIE_PODRECZNIKA_ZASADY.md](OMOWIENIE_PODRECZNIKA_ZASADY.md) jako głównego opracowania zasad gry.
+3. Przeczytaj `ZASADY_SZYBKI_DOSTEP.md` — skrót mechaniki do szybkiego użycia przy stole.
+4. Sprawdź `DRUZYNA.md` — skrót postaci graczy; pełne karty są w `../characters/player-characters/`.
+5. Sprawdź `NPC_INDEX.md` — szybki spis postaci niezależnych; pełne profile zapisujemy osobno.
+6. Sprawdź `STAN_KAMPANII.md` — aktualny stan, fakty, aktywne wątki i punkt wznowienia.
+7. Po sesji uzupełnij `STAN_KAMPANII.md`, dodaj zapis w `../sessions/` i zaktualizuj właściwe karty.
 
 ## Mapa plików Dragonbane
 
 - [Skrót zasad dla MG](ZASADY_SZYBKI_DOSTEP.md)
-- [Omówienie podręcznika „Zasady” — pełniejsze opracowanie](OMOWIENIE_PODRECZNIKA_ZASADY.md)
+- [GŁÓWNE OPRACOWANIE ZASAD — omówienie podręcznika](OMOWIENIE_PODRECZNIKA_ZASADY.md)
+- [Oryginalny podręcznik Dragonbane — PDF (Black Monk, wydruk drugi, marzec 2026)](DB_Box_Zasady_2026-03_WEB.pdf)
 - [Ściąga zasad do przygody wprowadzającej](ZASADY_SESJI_WPROWADZAJACEJ.md)
 - [Przygoda 001 — Tajemnica Starego Traktu](adventures/001-tajemnica-starego-traktu/PRZYGODA.md)
 - [Drużyna — skrót mechaniczny](DRUZYNA.md)
@@ -31,7 +33,9 @@
 - NPC wspólni dla świata: `../characters/npcs/`
 - Historia i świat (starsze notatki): `../campaign/story.md`, `../campaign/world.md`, `../campaign/quests.md`
 - Sesje: `../sessions/`
-- Oryginalny podręcznik zasad: plik PDF dostarczony w projekcie, nie kopiować jego treści w całości do repozytorium.
+- **Oryginalny podręcznik zasad:** [DB_Box_Zasady_2026-03_WEB.pdf](DB_Box_Zasady_2026-03_WEB.pdf) — źródło nadrzędne przy weryfikacji reguł.
+- **Główne opracowanie zasad gry:** [OMOWIENIE_PODRECZNIKA_ZASADY.md](OMOWIENIE_PODRECZNIKA_ZASADY.md) — pierwsze miejsce do sprawdzania ogólnych informacji i procedur.
+- **Szybka ściąga:** [ZASADY_SZYBKI_DOSTEP.md](ZASADY_SZYBKI_DOSTEP.md) — skrót do użycia podczas sesji. W razie wątpliwości wróć do PDF.
 
 ## Zasady porządku danych
 
@@ -45,4 +49,4 @@
 
 ## Stan dokumentacji
 
-Stan początkowy: 2026-12-04. Skrót zasad i omówienie podręcznika opracowano na podstawie dostarczonego podręcznika Dragonbane „Zasady”. Nie są zamiennikiem podręcznika, zwłaszcza przy wyjątkach, czarach, potworach i szczegółach ekwipunku.
+Stan początkowy: 2026-12-04. Skrót zasad i główne omówienie podręcznika opracowano na podstawie pliku `DB_Box_Zasady_2026-03_WEB.pdf` znajdującego się w tym katalogu. Nie są zamiennikiem podręcznika, zwłaszcza przy wyjątkach, czarach, potworach i szczegółach ekwipunku.
